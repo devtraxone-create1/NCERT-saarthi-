@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCERT Saathi — Free NCERT Solutions & Books 2026–27 · No Ads</title>
+<meta name="description" content="Clean, ad-free NCERT solutions and books for Classes 1–12, updated for session 2026–27.">
+<style>
+:root{
+  --bg:#f4f6fb; --card:#ffffff; --text:#18203a; --muted:#5d6784; --line:#e4e8f3;
+  --brand:#4f46e5; --brand2:#7c3aed; --brand-soft:#eef0ff; --brand-ink:#3730a3;
+  --ok:#15803d; --ok-soft:#e8f7ee; --amber:#b45309; --amber-soft:#fef3db;
+  --rose:#be123c; --rose-soft:#ffe9ef; --teal:#0f766e; --teal-soft:#dff5f2;
+  --shadow:0 10px 30px -12px rgba(23,32,70,.18); --shadow-sm:0 4px 14px -6px rgba(23,32,70,.14);
+  --r:16px; --r-sm:12px;
+}
+[data-theme="dark"]{
+  --bg:#0d1120; --card:#161c31; --text:#e7eaf6; --muted:#9aa4c2; --line:#262e4c;
+  --brand:#8b8cf8; --brand2:#b18cff; --brand-soft:#23264a; --brand-ink:#c7c9ff;
+  --ok:#4ade80; --ok-soft:#123324; --amber:#fbbf24; --amber-soft:#3a2d10;
+  --rose:#fb7185; --rose-soft:#3d1522; --teal:#2dd4bf; --teal-soft:#0e3330;
+  --shadow:0 14px 34px -14px rgba(0,0,0,.55); --shadow-sm:0 4px 14px -6px rgba(0,0,0,.5);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased; transition:background .25s ease,color .25s ease;
+}
+a{color:var(--brand); text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+::selection{background:var(--brand); color:#fff}
+
+/* ---------- header ---------- */
+.topbar{background:linear-gradient(90deg,var(--brand),var(--brand2)); color:#fff; text-align:center; font-size:13px; padding:7px 14px; letter-spacing:.2px}
+.topbar b{font-weight:700}
+header.site{
+  position:sticky; top:0; z-index:60; backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+  background:color-mix(in srgb, var(--card) 82%, transparent); border-bottom:1px solid var(--line);
+}
+.hwrap{max-width:1160px; margin:0 auto; padding:10px 18px; display:flex; align-items:center; gap:14px}
+.brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--text); font-weight:800; font-size:19px; letter-spacing:-.2px; white-space:nowrap}
+.brand:hover{text-decoration:none}
+.logo{width:38px; height:38px; border-radius:11px; background:linear-gradient(135deg,var(--brand),var(--brand2)); display:grid; place-items:center; box-shadow:var(--shadow-sm); flex:0 0 auto}
+.logo svg{width:21px; height:21px; fill:#fff}
+.brand small{display:block; font-size:10.5px; font-weight:600; color:var(--muted); letter-spacing:.4px; text-transform:uppercase}
+nav.main{margin-left:auto; display:flex; align-items:center; gap:4px}
+nav.main a.navlink, nav.main button.navlink{
+  padding:8px 12px; border-radius:10px; color:var(--muted); font-weight:600; font-size:14.5px; border:0; background:transparent; cursor:pointer; font-family:inherit;
+  transition:background .18s,color .18s; white-space:nowrap;
+}
+nav.main a.navlink:hover, nav.main button.navlink:hover{background:var(--brand-soft); color:var(--brand-ink); text-decoration:none}
+.searchbox{display:flex; align-items:center; gap:8px; background:var(--bg); border:1px solid var(--line); border-radius:12px; padding:7px 12px; min-width:230px}
+.searchbox input{border:0; outline:0; background:transparent; color:var(--text); font:inherit; font-size:14px; width:100%}
+.searchbox svg{width:16px; height:16px; fill:var(--muted); flex:0 0 auto}
+.iconbtn{width:38px; height:38px; border-radius:11px; border:1px solid var(--line); background:var(--card); color:var(--muted); display:grid; place-items:center; cursor:pointer; transition:all .18s}
+.iconbtn:hover{color:var(--brand-ink); border-color:var(--brand); background:var(--brand-soft)}
+.iconbtn svg{width:18px; height:18px; fill:currentColor}
+@media(max-width:840px){ .searchbox{display:none} nav.main a.navlink.hide-m{display:none} }
+@media(max-width:640px){
+  .hwrap{padding:9px 14px; gap:8px}
+  nav.main{gap:0}
+  nav.main a.navlink{padding:7px 9px; font-size:13px}
+  nav.main a.navlink.hide-s{display:none}
+  .brand{font-size:16.5px; gap:8px}
+  .brand small{display:none}
+  .logo{width:34px; height:34px}
+  .hero{padding:30px 20px 26px; border-radius:18px}
+  .hero .hsearch{flex-direction:column}
+  .hero .hsearch button{padding:12px 18px}
+  main{padding:18px 14px 46px}
+  .phead{padding:17px 16px}
+  .subj-head{padding:13px 14px}
+  .subj-head .sp{margin-left:0; width:100%}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ---------- layout ---------- */
+main{max-width:1160px; margin:0 auto; padding:26px 18px 60px; min-height:62vh}
+.crumbs{font-size:13.5px; color:var(--muted); margin-bottom:14px; display:flex; flex-wrap:wrap; gap:6px; align-items:center}
+.crumbs a{color:var(--muted)} .crumbs a:hover{color:var(--brand-ink)}
+.crumbs span.sep{opacity:.5}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative; overflow:hidden; border-radius:22px; padding:44px 34px 38px; color:#fff;
+  background:linear-gradient(135deg,#4338ca 0%,#6d28d9 55%,#9333ea 100%);
+  box-shadow:var(--shadow);
+}
+.hero::before{content:""; position:absolute; inset:0; background:
+  radial-gradient(600px 260px at 85% -10%, rgba(255,255,255,.22), transparent 60%),
+  radial-gradient(420px 260px at -5% 110%, rgba(255,255,255,.14), transparent 60%);}
+.hero::after{content:""; position:absolute; right:-60px; top:-60px; width:280px; height:280px; border-radius:50%; border:34px solid rgba(255,255,255,.08)}
+.hero .in{position:relative; z-index:1; max-width:720px}
+.hero h1{margin:0 0 10px; font-size:clamp(26px,4vw,40px); line-height:1.15; letter-spacing:-.6px; font-weight:800}
+.hero h1 span{color:#fde68a}
+.hero p{margin:0 0 22px; font-size:16.5px; opacity:.92; max-width:600px}
+.hero .hsearch{display:flex; gap:10px; max-width:560px}
+.hero .hsearch input{flex:1; border:0; border-radius:13px; padding:13px 16px; font:inherit; font-size:15px; outline:0; box-shadow:var(--shadow-sm)}
+.hero .hsearch button{border:0; border-radius:13px; padding:0 20px; background:#111827; color:#fff; font:inherit; font-weight:700; cursor:pointer; transition:transform .15s, background .2s}
+.hero .hsearch button:hover{background:#000; transform:translateY(-1px)}
+.hero .hnote{margin-top:14px; display:flex; flex-wrap:wrap; gap:8px}
+.hero .hnote span{font-size:12.5px; background:rgba(255,255,255,.16); padding:5px 11px; border-radius:999px; font-weight:600}
+
+/* ---------- sections ---------- */
+.sec{margin-top:38px}
+.sec-head{display:flex; align-items:end; justify-content:space-between; gap:12px; margin-bottom:16px}
+.sec-head h2{margin:0; font-size:23px; letter-spacing:-.3px}
+.sec-head p{margin:3px 0 0; color:var(--muted); font-size:14px}
+.stats{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:16px}
+.stat{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:15px 16px; box-shadow:var(--shadow-sm)}
+.stat b{display:block; font-size:23px; letter-spacing:-.4px}
+.stat span{font-size:12.5px; color:var(--muted); font-weight:600}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- class cards ---------- */
+.class-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(158px,1fr)); gap:14px}
+.ccard{
+  position:relative; display:block; background:var(--card); border:1px solid var(--line); border-radius:var(--r);
+  padding:16px 16px 14px; color:var(--text); text-decoration:none; overflow:hidden; box-shadow:var(--shadow-sm);
+  transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  animation:pop .45s ease both;
+}
+.ccard:hover{transform:translateY(-4px); box-shadow:var(--shadow); text-decoration:none; border-color:transparent}
+.ccard .bar{position:absolute; left:0; top:0; bottom:0; width:5px; border-radius:0 5px 5px 0}
+.ccard .num{font-size:30px; font-weight:800; letter-spacing:-1px; line-height:1}
+.ccard .lbl{font-size:12px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:.7px}
+.ccard .sub{margin-top:9px; font-size:12px; color:var(--muted); line-height:1.45; min-height:34px}
+.ccard .cnt{margin-top:8px; display:inline-flex; font-size:11.5px; font-weight:700; padding:3px 9px; border-radius:999px; background:var(--bg); color:var(--muted)}
+.stage-1 .bar{background:linear-gradient(180deg,#14b8a6,#0d9488)} .stage-1 .num{color:#0f766e}
+.stage-2 .bar{background:linear-gradient(180deg,#f59e0b,#d97706)} .stage-2 .num{color:#b45309}
+.stage-3 .bar{background:linear-gradient(180deg,#6366f1,#4f46e5)} .stage-3 .num{color:#4338ca}
+.stage-4 .bar{background:linear-gradient(180deg,#f43f5e,#e11d48)} .stage-4 .num{color:#be123c}
+[data-theme="dark"] .stage-1 .num{color:#2dd4bf} [data-theme="dark"] .stage-2 .num{color:#fbbf24}
+[data-theme="dark"] .stage-3 .num{color:#a5b4fc} [data-theme="dark"] .stage-4 .num{color:#fb7185}
+@keyframes pop{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none}}
+
+/* ---------- feature strip ---------- */
+.feats{display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
+.feat{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:17px; box-shadow:var(--shadow-sm); display:flex; gap:12px; align-items:flex-start}
+.feat .ic{width:40px; height:40px; border-radius:12px; display:grid; place-items:center; flex:0 0 auto; font-size:19px}
+.feat b{display:block; font-size:14.5px; margin-bottom:2px}
+.feat span{font-size:12.8px; color:var(--muted); line-height:1.45}
+@media(max-width:860px){.feats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.feats{grid-template-columns:1fr}}
+
+/* ---------- quick links ---------- */
+.qgrid{display:grid; grid-template-columns:repeat(2,1fr); gap:12px}
+@media(max-width:700px){.qgrid{grid-template-columns:1fr}}
+.ql{display:flex; align-items:center; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:var(--r-sm); padding:12px 14px; color:var(--text); box-shadow:var(--shadow-sm); transition:transform .16s, box-shadow .16s}
+.ql:hover{transform:translateY(-2px); box-shadow:var(--shadow); text-decoration:none}
+.ql .tag{flex:0 0 auto; font-size:11px; font-weight:800; padding:4px 9px; border-radius:8px; letter-spacing:.3px}
+.ql b{font-size:14px; line-height:1.35; display:block}
+.ql small{color:var(--muted); font-size:12px}
+
+/* ---------- page heads ---------- */
+.phead{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:22px 24px; box-shadow:var(--shadow-sm); margin-bottom:18px}
+.phead h1{margin:0 0 4px; font-size:clamp(22px,3vw,30px); letter-spacing:-.5px}
+.phead p{margin:0; color:var(--muted); font-size:14px}
+.phead .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+.chip{font-size:12.5px; font-weight:700; padding:5px 12px; border-radius:999px; background:var(--bg); color:var(--muted); border:1px solid var(--line)}
+.chip.brand{background:var(--brand-soft); color:var(--brand-ink); border-color:transparent}
+.chip.ok{background:var(--ok-soft); color:var(--ok); border-color:transparent}
+
+/* ---------- subject cards ---------- */
+.subj{background:var(--card); border:1px solid var(--line); border-radius:var(--r); box-shadow:var(--shadow-sm); margin-bottom:16px; overflow:hidden}
+.subj-head{display:flex; flex-wrap:wrap; align-items:center; gap:10px; padding:16px 20px; border-bottom:1px solid var(--line)}
+.subj-ico{width:40px; height:40px; border-radius:12px; display:grid; place-items:center; font-size:19px; flex:0 0 auto}
+.subj-head h3{margin:0; font-size:17.5px; letter-spacing:-.2px}
+.subj-head .bk{display:block; font-size:12.5px; color:var(--muted); font-weight:600; margin-top:1px}
+.subj-head .sp{margin-left:auto; display:flex; gap:8px; flex-wrap:wrap}
+.btn{display:inline-flex; align-items:center; gap:7px; border-radius:10px; padding:8px 13px; font-size:13px; font-weight:700; border:1px solid var(--line); color:var(--text); background:var(--card); cursor:pointer; transition:all .16s; text-decoration:none; font-family:inherit}
+.btn:hover{text-decoration:none; border-color:var(--brand); color:var(--brand-ink); background:var(--brand-soft)}
+.btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand2)); color:#fff; border:0; box-shadow:var(--shadow-sm)}
+.btn.primary:hover{transform:translateY(-1px); color:#fff}
+.btn.ok{background:var(--ok-soft); color:var(--ok); border-color:transparent}
+.subj-body{padding:8px 10px 12px}
+.unit-label{display:flex; align-items:center; gap:8px; font-size:12px; font-weight:800; letter-spacing:.6px; text-transform:uppercase; color:var(--muted); padding:11px 10px 5px}
+.unit-label i{font-style:normal; background:var(--brand-soft); color:var(--brand-ink); border-radius:7px; padding:2px 8px; font-size:11px}
+.chap{display:flex; align-items:center; gap:11px; padding:9px 10px; border-radius:11px; color:var(--text); transition:background .14s; text-decoration:none}
+.chap:hover{background:var(--bg); text-decoration:none}
+.chap .no{flex:0 0 auto; min-width:27px; height:27px; padding:0 6px; border-radius:8px; background:var(--bg); border:1px solid var(--line); display:grid; place-items:center; font-size:11.5px; font-weight:800; color:var(--muted)}
+.chap:hover .no{background:var(--brand-soft); color:var(--brand-ink); border-color:transparent}
+.chap .tx{flex:1; font-size:14.5px; font-weight:600; line-height:1.35}
+.chap .bdg{margin-left:auto; flex:0 0 auto; font-size:10.5px; font-weight:800; padding:3px 8px; border-radius:999px; white-space:nowrap}
+.bdg.full{background:var(--ok-soft); color:var(--ok)}
+.bdg.done{background:var(--teal-soft); color:var(--teal)}
+.chap .arr{color:var(--muted); opacity:.55; flex:0 0 auto; transition:transform .15s}
+.chap:hover .arr{transform:translateX(3px); opacity:1; color:var(--brand-ink)}
+.note-line{font-size:12.5px; color:var(--amber); background:var(--amber-soft); border-radius:10px; padding:8px 12px; margin:8px 10px 4px}
+
+/* progress bar */
+.prog{height:8px; border-radius:99px; background:var(--bg); overflow:hidden; border:1px solid var(--line)}
+.prog i{display:block; height:100%; border-radius:99px; background:linear-gradient(90deg,var(--brand),var(--brand2)); transition:width .4s ease}
+
+/* ---------- solutions page ---------- */
+.sol-top{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:14px}
+.sol-sec{margin-top:26px}
+.sol-sec h2{font-size:18.5px; margin:0 0 12px; padding-left:12px; border-left:4px solid var(--brand); letter-spacing:-.2px}
+.qa{background:var(--card); border:1px solid var(--line); border-radius:var(--r-sm); margin-bottom:10px; box-shadow:var(--shadow-sm); overflow:hidden}
+.qa summary{list-style:none; cursor:pointer; padding:14px 16px; display:flex; gap:12px; align-items:flex-start; font-weight:700; font-size:15px; line-height:1.5}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary .qmark{flex:0 0 auto; width:26px; height:26px; border-radius:8px; background:var(--brand-soft); color:var(--brand-ink); display:grid; place-items:center; font-size:12.5px; font-weight:800; margin-top:1px}
+.qa summary .qtxt{flex:1; white-space:pre-line}
+.qa summary .chev{flex:0 0 auto; color:var(--muted); transition:transform .2s; margin-top:4px}
+.qa[open] summary .chev{transform:rotate(180deg)}
+.qa[open] summary{background:var(--bg)}
+.qa .ans{padding:14px 16px 16px 54px; border-top:1px dashed var(--line); font-size:14.8px; line-height:1.7}
+.qa .ans p{margin:0 0 9px}
+.qa .ans p:last-child{margin-bottom:0}
+.eq{background:var(--bg); border:1px solid var(--line); border-radius:9px; padding:8px 14px; margin:8px 0; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:13.8px; overflow-x:auto; white-space:nowrap}
+@media(max-width:600px){ .qa .ans{padding-left:18px} }
+
+.res-card{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:20px 22px; box-shadow:var(--shadow-sm); margin-bottom:14px}
+.res-card h3{margin:0 0 6px; font-size:16.5px}
+.res-card p{margin:0 0 12px; color:var(--muted); font-size:13.8px}
+.res-links{display:flex; flex-wrap:wrap; gap:10px}
+.pn{display:flex; justify-content:space-between; gap:12px; margin-top:26px}
+.pn a{flex:1; background:var(--card); border:1px solid var(--line); border-radius:var(--r-sm); padding:12px 15px; color:var(--text); box-shadow:var(--shadow-sm); transition:all .16s; max-width:49%}
+.pn a:hover{border-color:var(--brand); text-decoration:none; transform:translateY(-2px)}
+.pn small{display:block; color:var(--muted); font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.5px; margin-bottom:2px}
+.pn b{font-size:13.8px; line-height:1.35}
+.pn a.next{text-align:right; margin-left:auto}
+
+/* search page */
+.srch-res{display:flex; flex-direction:column; gap:9px}
+.sr{display:flex; align-items:center; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:var(--r-sm); padding:11px 14px; color:var(--text); box-shadow:var(--shadow-sm); transition:transform .14s}
+.sr:hover{transform:translateX(3px); text-decoration:none; border-color:var(--brand)}
+.sr .cls{flex:0 0 auto; background:var(--brand-soft); color:var(--brand-ink); font-weight:800; font-size:12px; border-radius:8px; padding:4px 9px}
+.sr b{font-size:14.3px}
+.sr small{display:block; color:var(--muted); font-size:12px}
+
+/* footer */
+footer.site{border-top:1px solid var(--line); background:var(--card); margin-top:40px}
+.fwrap{max-width:1160px; margin:0 auto; padding:28px 18px 34px; display:grid; grid-template-columns:1.6fr 1fr 1fr; gap:24px}
+footer h4{margin:0 0 8px; font-size:14px; letter-spacing:.2px}
+footer p, footer a{font-size:13px; color:var(--muted); margin:0 0 6px; display:block}
+footer a:hover{color:var(--brand-ink)}
+.fbot{border-top:1px solid var(--line); text-align:center; padding:14px; font-size:12.5px; color:var(--muted)}
+@media(max-width:760px){.fwrap{grid-template-columns:1fr; gap:16px}}
+
+.toast{position:fixed; bottom:22px; left:50%; transform:translate(-50%,20px); background:#111827; color:#fff; padding:10px 18px; border-radius:12px; font-size:14px; opacity:0; pointer-events:none; transition:all .25s ease; z-index:99; box-shadow:var(--shadow)}
+.toast.on{opacity:1; transform:translate(-50%,0)}
+
+@media print{
+  header.site, .topbar, footer.site, .pn, .sol-top, .crumbs {display:none !important}
+  body{background:#fff}
+  .qa{break-inside:avoid; box-shadow:none}
+  .qa .ans{display:block !important}
+}
+main.view{animation:fadeUp .3s ease both}
+@keyframes fadeUp{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
+@media (prefers-reduced-motion: reduce){ *{animation:none !important; transition:none !important} html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="topbar">🎓 <b>Session 2026–27</b> — New NCF books for Classes 1–9 &nbsp;•&nbsp; Class 10–12 use current NCERT books &nbsp;•&nbsp; 100% ad-free</div>
+<header class="site">
+  <div class="hwrap">
+    <a class="brand" href="#/">
+      <span class="logo"><svg viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17.2a.8.8 0 0 1-.8.8H6.6A2.6 2.6 0 0 0 4 22.6V4.5zm2.6-.9a.9.9 0 0 0-.9.9v14.4c.28-.13.58-.2.9-.2h11.6V3.6H6.6zM7 6.2h8v1.6H7V6.2zm0 3.4h8v1.6H7V9.6z"/></svg></span>
+      <span>NCERT Saathi<small>Solutions &amp; Books · No Ads</small></span>
+    </a>
+    <nav class="main">
+      <a class="navlink" href="#/">Home</a>
+      <a class="navlink hide-m hide-s" href="#/classes">Classes</a>
+      <a class="navlink" href="#/solutions">Full Solutions</a>
+    </nav>
+    <div class="searchbox">
+      <svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 1 0 4.9 14.3l5 5 1.4-1.4-5-5A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+      <input id="hsearch" type="search" placeholder="Search chapters… e.g. Light, Fractions, Letter to God" aria-label="Search chapters">
+    </div>
+    <button class="iconbtn" id="themeBtn" title="Toggle dark mode" aria-label="Toggle dark mode">
+      <svg id="themeIcon" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="app" class="view"></main>
+
+<footer class="site">
+  <div class="fwrap">
+    <div>
+      <h4>NCERT Saathi</h4>
+      <p>A clean, ad-free study dashboard for CBSE students. Full, step-by-step solutions are written right here for key chapters, and every other chapter links straight to trusted solution pages and the official NCERT textbooks.</p>
+    </div>
+    <div>
+      <h4>Official links</h4>
+      <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">NCERT Textbooks (ncert.nic.in)</a>
+      <a href="https://cbseacademic.nic.in/curriculum_2027.html" target="_blank" rel="noopener">CBSE Curriculum 2026–27</a>
+      <a href="https://www.tiwariacademy.com/ncert-solutions/" target="_blank" rel="noopener">Tiwari Academy Solutions</a>
+      <a href="https://www.learncbse.in/" target="_blank" rel="noopener">LearnCBSE</a>
+    </div>
+    <div>
+      <h4>Quick jump</h4>
+      <a href="#/class/10">Class 10</a>
+      <a href="#/class/9">Class 9 (new books)</a>
+      <a href="#/class/6">Class 6 (new books)</a>
+      <a href="#/solutions">Full solutions inside</a>
+    </div>
+  </div>
+  <div class="fbot">Personal study dashboard • Session 2026–27 • Zero ads, zero pop-ups. NCERT is the authority for books; links open on the official site.</div>
+</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+/* CHAPTERS + RESOURCES — Classes 1–5 (NCF books, 2026-27) */
+const DATA_1_5 = {
+  1: [
+    { n: "English", b: "Mridang", u: [
+      ["1", "Fun with Friends", ["Two Little Hands","Greetings"]],
+      ["2", "Life Around Us", ["Picture Time","The Cap-seller and the Monkeys","A Farm","Fun with Pictures","The Food we Eat"]],
+      ["3", "Seasons", ["The Four Seasons","Anandi's Rainbow"]]
+    ]},
+    { n: "Maths", b: "Joyful Mathematics", u: [
+      ["1", "Numbers & Shapes", ["Finding the Furry Cat! (Pre-number Concepts)","What is Long? What is Round? (Shapes)","Mango Treat (Numbers 1 to 9)","Making 10 (Numbers 10 to 20)","How Many? (Addition & Subtraction)","Vegetable Farm (Add & Subtract up to 20)"]],
+      ["2", "Numbers, Time & Money", ["Lina's Family (Measurement)","Fun with Numbers (21 to 99)","Utsav (Patterns)","How do I Spend my Day? (Time)","How Many Times? (Multiplication)","How Much Can We Spend? (Money)","So Many Toys (Data Handling)"]]
+    ]},
+    { n: "Hindi", b: "Sarangi", u: [
+      ["1", "परिवार", ["मीना का परिवार","दादा-दादी","रीना का दिन","रानी भी"]],
+      ["2", "जीव-जगत", ["मिठाई","तीन साथी","वाह, मेरे घोड़े!","खतरे में साँप"]],
+      ["3", "हमारा खान-पान", ["आलू की सड़क","झूलम-झूली","भुट्टे","फूली रोटी"]],
+      ["4", "त्योहार और मेले", ["मेला","बरखा और मेघा","होली","जन्मदिवस पर पेड़ लगाओ"]],
+      ["5", "हरी-भरी दुनिया", ["हवा","कितनी प्यारी है ये दुनिया","चाँद का बच्चा"]]
+    ]}
+  ],
+  2: [
+    { n: "English", b: "Mridang", u: [
+      ["1", "Fun with Friends", ["My Bicycle","Picture Reading"]],
+      ["2", "Welcome to My World", ["It is Fun","Seeing without Seeing"]],
+      ["3", "Going Places", ["Come Back Soon","Between Home and School","This is My Town"]],
+      ["4", "Life Around Us", ["A Show of Clouds","My Name","The Crow","The Smart Monkey"]],
+      ["5", "Harmony", ["Little Drops of Water","We are all Indians"]]
+    ]},
+    { n: "Maths", b: "Joyful Mathematics", u: [
+      ["1", "Numbers & Operations", ["A Day at the Beach (Counting in Groups)","Shapes Around Us (3D Shapes)","Fun with Numbers (Numbers 1 to 100)","Shadow Story (2D Shapes)","Playing with Lines (Lines & Orientations)","Decoration for Festival (Addition & Subtraction)"]],
+      ["2", "Measurement & Data", ["Rani's Gift (Measurement)","Grouping and Sharing (Multiplication & Division)","Which Season is it? (Time)","Fun at the Fair (Money)","Data Handling"]]
+    ]},
+    { n: "Hindi", b: "Sarangi", u: [
+      ["1", "परिवार", ["नीमा की दादी","घर","माला की चाँदी की पायल","माँ"]],
+      ["2", "जीव-जगत", ["ठठू और मैं","चींटा","टिल्लू जी","तीन दोस्त"]],
+      ["3", "दुनिया रंग-बिरंगी", ["दुनिया रंग-बिरंगी","कौन","बैंगनी जोजो","तोषिया का सपना"]],
+      ["4", "तालाब, बीज और किसान", ["तालाब","बीज","किसान","मूली","बरसात और मेंढक","शेर और चूहे की दोस्ती"]],
+      ["5", "खेल और कहानियाँ", ["ऊँट","छुपन-छुपाई","हाथी साइकिल चला रहा था","चार दिशाएँ","चंदा मामा","गिरे ताल में चंदा मामा","सबसे बड़ा छाता","बादल"]]
+    ]}
+  ],
+  3: [
+    { n: "English", b: "Santoor", u: [
+      ["1", "Fun with Friends", ["Colours","Badal and Moti","Best Friends"]],
+      ["2", "Toys and Games", ["Out in the Garden","Talking Toys","Paper Boats"]],
+      ["3", "Good Food", ["The Big Laddoo","Thank God","Madhu's Wish"]],
+      ["4", "The Sky", ["Night","Chanda Mama Counts the Stars","Chandrayaan"]]
+    ]},
+    { n: "Maths", b: "Maths Mela", u: [
+      ["", "Chapters", ["What's in a Name?","Toy Joy","Double Century","Vacation with My Nani Maa","Fun with Shapes","House of Hundreds – I","Celebration Begins! (Raksha Bandhan)","Fair Share","House of Hundreds – II","Fun at Class Party!","Filling and Lifting","Give and Take","Time Goes On","The Surajkund Fair"]]
+    ]},
+    { n: "EVS", b: "Our Wondrous World", u: [
+      ["1", "Our Families and Communities", ["Family and Friends","Going to the Mela","Celebrating Festivals"]],
+      ["2", "Life Around Us", ["Getting to Know Plants","Plants and Animals Live Together","Living in Harmony"]],
+      ["3", "Gifts of Nature", ["Water: A Precious Gift","Food We Eat","Staying Healthy and Happy"]],
+      ["4", "Things Around Us", ["This World of Things","Making Things","Taking Charge of Waste"]]
+    ]},
+    { n: "Hindi", b: "Veena", u: [
+      ["1", "हमारा पर्यावरण", ["सीखो (कविता)","चींटी (कविता)","कितने पैर?","बया हमारी चिड़िया रानी","आम का पेड़"]],
+      ["2", "हमारे मित्र", ["बीरबल की खिचड़ी","मित्र को पत्र","चतुर गीदड़","प्रकृति पर्व – फूलदेई"]],
+      ["3", "आओ खेलें", ["रस्साकशी","एक जादुई पिटारा"]],
+      ["4", "अपना-अपना काम", ["अपना-अपना काम","पेड़ों की अम्मा 'थिमक्का'","किसान की होशियारी"]],
+      ["5", "हमारा देश", ["भारत","चंद्रयान (संवाद)","बोलने वाली माँद","हम अनेक किंतु एक"]]
+    ]}
+  ],
+  4: [
+    { n: "English", b: "Santoor", u: [
+      ["1", "My Land", ["Together We Can","The Tinkling Bells","Be Smart, Be Safe"]],
+      ["2", "My Beautiful World", ["One Thing at a Time","The Old Stag","Braille"]],
+      ["3", "Fun with Games", ["Fit Body, Fit Mind, Fit Nation","The Lagori Champions","Hekko"]],
+      ["4", "Up High", ["The Swing","A Journey to the Magical Mountains","Maheshwar"]]
+    ]},
+    { n: "Maths", b: "Maths Mela", u: [
+      ["", "Chapters", ["Shapes Around Us","Hide and Seek","Patterns Around Us","Thousands Around Us","Sharing and Measuring","Measuring Length","The Cleanest Village","Weigh It, Pour It","Equal Groups","Elephants, Tigers, and Leopards","Fun with Symmetry","Ticking Clocks and Turning Calendar","The Transport Museum","Data Handling"]]
+    ]},
+    { n: "EVS", b: "Our Wondrous World", u: [
+      ["1", "Our Community", ["Living Together","Exploring Our Neighbourhood"]],
+      ["2", "Life Around Us", ["Nature Trail","Growing up with Nature"]],
+      ["3", "Health and Well-being", ["Food for Health","Happy and Healthy Living"]],
+      ["4", "Things Around Us", ["How Things Work","How Things are Made"]],
+      ["5", "Our Environment", ["Different Lands, Different Lives","Our Sky"]]
+    ]},
+    { n: "Hindi", b: "Veena", u: [
+      ["", "पाठ", ["चिड़िया का गीत","बगीचे का घोंघा","नीम","हमारा आहार","आसमान गिरा","जयपुर से पत्र","नकली हीरे","ओणम के रंग","मिठाइयों का सम्मेलन","कैमरा","कविता का कमाल","शतरंज में मात","हमारा आदित्य"]]
+    ]}
+  ],
+  5: [
+    { n: "English", b: "Santoor", u: [
+      ["1", "Let's Have Fun", ["Papa's Spectacles","Gone with the Scooter"]],
+      ["2", "My Colourful World", ["The Rainbow","The Wise Parrot"]],
+      ["3", "Water", ["The Frog","What a Tank!"]],
+      ["4", "Ups and Downs", ["Gilli Danda","The Decision of the Panchayat"]],
+      ["5", "Work is Worship", ["Vocation","Glass Bangles"]]
+    ]},
+    { n: "Maths", b: "Maths Mela", u: [
+      ["", "Chapters", ["We the Travellers – I","Fractions","Angles as Turns","We the Travellers – II","Far and Near","The Dairy Farm","Shapes and Patterns","Weight and Capacity","Coconut Farm","Symmetrical Designs","Grandmother's Quilt","Racing Seconds","Animal Jumps","Maps and Locations","Data Through Pictures"]]
+    ]},
+    { n: "EVS", b: "Our Wondrous World", u: [
+      ["1", "Life Around Us", ["Water – The Essence of Life","Journey of a River"]],
+      ["2", "Health and Well-being", ["The Mystery of Food","Our School – A Happy Place"]],
+      ["3", "Incredible India", ["Our Vibrant Country","Some Unique Places"]],
+      ["4", "Things Around Us", ["Energy – How Things Work","Clothes – How Things are Made"]],
+      ["5", "Our Amazing Planet", ["Rhythms of Nature","Earth – Our Shared Home"]]
+    ]},
+    { n: "Hindi", b: "Veena", u: [
+      ["", "पाठ", ["किरन","न्याय की कुर्सी","चाँद का कुरता","साङ्केन","सुंदरिया","चतुर चित्रकार","मेरा बचपन","काज़ीरंगा राष्ट्रीय उद्यान की यात्रा","न्याय","तीन मछलियाँ","हमारे ये कलामंदिर","गंगा की कहानी"]]
+    ]}
+  ]
+};
+
+/* ---- Resources: NCERT books (official PDFs), Solutions, Notes, Worksheets ---- */
+const RES_1_5 = {
+  "1-English": { book: "Mridang", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-1/english/" },
+  "1-Maths": { book: "Joyful Mathematics", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-1/maths/" },
+  "1-Hindi": { book: "Sarangi", pdf: "https://ncert.nic.in/textbook.php", ys: "https://onepointlearning.com/ncert-solutions-class-1-hindi-sarangi/" },
+  "2-English": { book: "Mridang", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-2/english/" },
+  "2-Maths": { book: "Joyful Mathematics", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-2/maths/" },
+  "2-Hindi": { book: "Sarangi", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-2/hindi/" },
+  "3-English": { book: "Santoor", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-3/english/" },
+  "3-Maths": { book: "Maths Mela", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-3/maths/" },
+  "3-EVS": { book: "Our Wondrous World", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-3/evs/" },
+  "3-Hindi": { book: "Veena", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-3/hindi/" },
+  "4-English": { book: "Santoor", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-4/english/" },
+  "4-Maths": { book: "Maths Mela", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-4/maths/" },
+  "4-EVS": { book: "Our Wondrous World", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-4/evs/" },
+  "4-Hindi": { book: "Veena", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-4/hindi/" },
+  "5-English": { book: "Santoor", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-5/english/" },
+  "5-Maths": { book: "Maths Mela", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-5/maths/" },
+  "5-EVS": { book: "Our Wondrous World", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-5/evs/" },
+  "5-Hindi": { book: "Veena", pdf: "https://ncert.nic.in/textbook.php", ys: "https://www.tiwariacademy.com/ncert-solutions/class-5/hindi/" }
+};
+
+/* CHAPTERS + RESOURCES — Classes 6–8 (NCF-SE 2023 books, 2026-27) */
+const DATA_6_8 = {
+  6: [
+    { n: "Maths", b: "Ganita Prakash", u: [
+      ["", "Chapters", ["Patterns in Mathematics","Lines and Angles","Number Play","Data Handling and Presentation","Prime Time","Perimeter and Area","Fractions","Playing with Constructions","Symmetry","The Other Side of Zero"]]
+    ]},
+    { n: "Science", b: "Curiosity", u: [
+      ["", "Chapters", ["The Wonderful World of Science","Diversity in the Living World","Mindful Eating: A Path to a Healthy Body","Exploring Magnets","Measurement of Length and Motion","Materials Around Us","Temperature and its Measurement","A Journey through States of Water","Methods of Separation in Everyday Life","Living Creatures: Exploring their Characteristics","Nature's Treasures","Beyond Earth"]]
+    ]},
+    { n: "English", b: "Poorvi", u: [
+      ["1", "Fables and Folk Tales", ["A Bottle of Dew","The Raven and the Fox","Rama to the Rescue"]],
+      ["2", "Friendship", ["The Unlikely Best Friends","A Friend's Prayer","The Chair"]],
+      ["3", "Nurturing Nature", ["Neem Baba","What a Bird Thought","Spices that Heal Us"]],
+      ["4", "Sports and Wellness", ["Change of Heart","The Winner","Yoga – A Way of Life"]],
+      ["5", "Culture and Tradition", ["Hamara Bharat – Incredible India!","The Kites","Ila Sachani: Embroidering Dreams with Her Feet","National War Memorial"]]
+    ]},
+    { n: "Hindi", b: "Malhar", u: [
+      ["", "पाठ", ["मातृभूमि (कविता)","गोल (संस्मरण)","पहली बूँद (कविता)","हार की जीत (कहानी)","रहीम के दोहे","मेरी माँ (आत्मकथा)","जलाते चलो (कविता)","सत्रिया और बिहू नृत्य (निबंध)","मैया मैं नहिं माखन खायो (पद)","परीक्षा (कहानी)","चेतक की वीरता (कविता)","हिंद महासागर में छोटा-सा हिंदुस्तान (यात्रा वृत्तांत)","पेड़ की बात (निबंध)"]]
+    ]},
+    { n: "Social Science", b: "Exploring Society: India and Beyond", u: [
+      ["A", "India and the World: Land and the People", ["Locating Places on the Earth","Oceans and Continents","Landforms and Life"]],
+      ["B", "Tapestry of the Past", ["Timeline and Sources of History","India, That Is Bharat","The Beginnings of Indian Civilisation"]],
+      ["C", "Our Cultural Heritage and Knowledge Traditions", ["India's Cultural Roots","Unity in Diversity, or 'Many in the One'"]],
+      ["D", "Governance and Democracy", ["Family and Community","Grassroots Democracy – Part 1: Governance","Grassroots Democracy – Part 2: Local Government in Rural Areas","Grassroots Democracy – Part 3: Local Government in Urban Areas"]],
+      ["E", "Economic Life Around Us", ["The Value of Work","Economic Activities Around Us"]]
+    ]},
+    { n: "Sanskrit", b: "Deepakam", u: [
+      ["", "पाठ", ["वयं वर्णमालां पठामः","संयुक्त-व्यञ्जनानि","एषः कः? एषा का? एतत् किम्?","अहं च त्वं च","संख्यागणना ननु सरला","अहं प्रातः उत्तिष्ठामि","शूराः वयं धीराः वयम्","सः एव महान् चित्रकारः","अतिथिदेवो भव","बुद्धिः सर्वार्थसाधिका","यः जानाति सः पण्डितः","त्वम् आपणं गच्छ","पृथिव्यां त्रीणि रत्नानि","आलस्यं हि मनुष्याणां शरीरस्थो महान् रिपुः","माधवस्य प्रियम् अङ्गम्","वृक्षाः सत्पुरुषाः इव"]]
+    ]}
+  ],
+  7: [
+    { n: "Maths", b: "Ganita Prakash (Part I & II)", u: [
+      ["I", "Part I", ["Large Numbers Around Us","Arithmetic Expressions","A Peek Beyond the Point","Expressions Using Letter-Numbers","Parallel and Intersecting Lines","Number Play","A Tale of Three Intersecting Lines","Working with Fractions"]],
+      ["II", "Part II", ["Geometric Twins","Operations with Integers","Finding Common Ground","Another Peek Beyond the Point","Connecting the Dots…","Constructions and Tilings","Finding the Unknown"]]
+    ]},
+    { n: "Science", b: "Curiosity", u: [
+      ["", "Chapters", ["The Ever-Evolving World of Science","Exploring Substances: Acidic, Basic, and Neutral","Electricity: Circuits and their Components","The World of Metals and Non-metals","Changes Around Us: Physical and Chemical","Adolescence: A Stage of Growth and Change","Heat Transfer in Nature","Measurement of Time and Motion","Life Processes in Animals","Life Processes in Plants","Light: Shadows and Reflections","Earth, Moon, and the Sun"]]
+    ]},
+    { n: "English", b: "Poorvi", u: [
+      ["1", "Learning Together", ["The Day the River Spoke","Try Again","Three Days to See"]],
+      ["2", "Wit and Humour", ["Animals, Birds, and Dr. Dolittle","A Funny Man","Say the Right Thing"]],
+      ["3", "Dreams and Discoveries", ["My Brother's Great Invention","Paper Boats","North, South, East, West"]],
+      ["4", "Travel and Adventure", ["The Tunnel","Travel","Conquering the Summit"]],
+      ["5", "Bravehearts", ["A Homage to Our Brave Soldiers","My Dear Soldiers","Rani Abbakka"]]
+    ]},
+    { n: "Hindi", b: "Malhar", u: [
+      ["", "पाठ", ["माँ, कह एक कहानी (कविता)","तीन बुद्धिमान (लोककथा)","फूल और काँटा (कविता)","पानी रे पानी (निबंध)","नहीं होना बीमार (कहानी)","गिरिधर कविराय की कुण्डलियाँ (कविता)","वर्षा-बहार (कविता)","बिरजू महाराज से साक्षात्कार","चिड़िया (कविता)","मीरा के पद"]]
+    ]},
+    { n: "Social Science", b: "Exploring Society: India and Beyond (Part I & II)", u: [
+      ["I", "Part I", ["Geographical Diversity of India","Understanding the Weather","Climates of India","New Beginnings: Cities and States","The Rise of Empires","The Age of Reorganisation","The Gupta Era: An Age of Tireless Creativity","How the Land Becomes Sacred","From the Rulers to the Ruled: Types of Governments","The Constitution of India: An Introduction","From Barter to Money","Understanding Markets"]],
+      ["II", "Part II", ["The Story of Indian Farming","India and Her Neighbours","Empires and Kingdoms: 6th to 10th Centuries","Turning Tides: 11th and 12th Centuries","India, a Home to Many","The State, the Government, and You","Infrastructure: Engine of India's Development","Banks and the Magic of Finance"]]
+    ]},
+    { n: "Sanskrit", b: "Deepakam", u: [
+      ["", "पाठ", ["वन्दे भारतमातरम्","नित्यं पिबामः सुभाषितरसम्","मित्राय नमः","न लभ्यते चेत् आम्लं द्राक्षाफलम्","सेवा हि परमो धर्मः","क्रीडाम वयं श्लोकान्त्याक्षरीम्","ईशावास्यम् इदं सर्वम्","हितं मनोहारि च दुर्लभं वचः","अन्नाद् भवन्ति भूतानि","दशमः कः?","द्वीपेषु रम्यः द्वीपोऽण्डमानः","वीराङ्गना पन्नाधाया"]]
+    ]}
+  ],
+  8: [
+    { n: "Maths", b: "Ganita Prakash (Part I & II)", u: [
+      ["I", "Part I", ["A Square and A Cube","Power Play","A Story of Numbers","Quadrilaterals","Number Play","We Distribute, Yet Things Multiply","Proportional Reasoning – 1"]],
+      ["II", "Part II", ["Fractions in Disguise","The Baudhāyana–Pythagoras Theorem","Proportional Reasoning – 2","Exploring Some Geometric Themes","Tales by Dots and Lines","Algebra Play","Area"]]
+    ]},
+    { n: "Science", b: "Curiosity", u: [
+      ["", "Chapters", ["Exploring the Investigative World of Science","The Invisible Living World: Beyond Our Naked Eye","Health: The Ultimate Treasure","Electricity: Magnetic and Heating Effects","Exploring Forces","Pressure, Winds, Storms, and Cyclones","Particulate Nature of Matter","Nature of Matter: Elements, Compounds, and Mixtures","The Amazing World of Solutes, Solvents, and Solutions","Light: Mirrors and Lenses","Keeping Time with the Skies","How Nature Works in Harmony","Our Home: Earth, a Unique Life-Sustaining Planet"]]
+    ]},
+    { n: "English", b: "Poorvi", u: [
+      ["1", "Wit and Wisdom", ["The Wit that Won Hearts","A Concrete Example","Wisdom Paves the Way"]],
+      ["2", "Values and Dispositions", ["A Tale of Valour: Major Somnath Sharma and the Battle of Badgam","Somebody's Mother","Verghese Kurien: I Too Had a Dream"]],
+      ["3", "Mystery and Magic", ["The Case of the Fifth Word","The Magic Brush of Dreams","Spectacular Wonders"]],
+      ["4", "Environment", ["The Cherry Tree","Harvest Hymn","Waiting for the Rain"]],
+      ["5", "Science and Curiosity", ["Feathered Friend","Magnifying Glass","Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science"]]
+    ]},
+    { n: "Hindi", b: "Malhar", u: [
+      ["", "पाठ", ["स्वदेश","दो गौरैया","एक आशीर्वाद","हरिद्वार","कबीर के दोहे","एक टोकरी भर मिट्टी","मत बाँधो","नए मेहमान","आदमी का अनुपात","तरुण के स्वप्न"]]
+    ]},
+    { n: "Social Science", b: "Exploring Society: India and Beyond (Part I & II)", u: [
+      ["I", "Part I", ["Natural Resources and Their Use","Reshaping India's Political Map","The Rise of the Marathas","The Colonial Era in India","Universal Franchise and India's Electoral System","The Parliamentary System: Legislature and Executive","Factors of Production"]],
+      ["II", "Part II", ["World Geography: Some Glimpses","India's Long Road to Independence","A Journey Through Indian Architecture","The Role of the Judiciary in Our Society","Citizenship: Rights and Duties","Dynamics of Population","India's Urban Landscape","Cultural Currents: 13th to 17th Centuries"]]
+    ]},
+    { n: "Sanskrit", b: "Deepakam", u: [
+      ["", "पाठ", ["संगच्छध्वं संवदध्वम्","अल्पानामपि वस्तूनां संहतिः कार्यसाधिका","सुभाषितरसं पीत्वा जीवनं सफलं कुरु","प्रणम्यो देशभक्तोऽयं गोपबन्धुर्महामनाः","गीता सुगीता कर्तव्या","डिजिभारतम् – युगपरिवर्तनम्","मञ्जुलमञ्जूषा सुन्दरसुरभाषा","पश्यत कोणमैशान्यं भारतस्य मनोहरम्","कोऽरुक्? कोऽरुक्? कोऽरुक्?","सन्निमित्ते वरं त्यागः (क-भागः)","सन्निमित्ते वरं त्यागः (ख-भागः)","सम्यग्वर्णप्रयोगेण ब्रह्मलोके महीयते","वर्णोच्चारण-शिक्षा"]]
+    ]}
+  ]
+};
+
+/* ---- Resources ---- */
+const RES_6_8 = {
+  "6-Maths": { book: "Ganita Prakash", ys: "https://www.tiwariacademy.com/ncert-solutions/class-6/maths/", lc: "https://www.learncbse.in/ncert-solutions-for-class-6th-maths-chapter-1-knowing-our-numbers/", note: "New NCF book: chapters differ from the old Class 6 Maths." },
+  "6-Science": { book: "Curiosity", ys: "https://www.tiwariacademy.com/ncert-solutions/class-6/science/", note: "New NCF book: 'Curiosity' replaces the old Science book." },
+  "6-English": { book: "Poorvi", ys: "https://www.tiwariacademy.com/ncert-solutions/class-6/english/", note: "New NCF book: 'Poorvi' replaces Honeysuckle & A Pact with the Sun." },
+  "6-Hindi": { book: "Malhar", ys: "https://www.tiwariacademy.com/ncert-solutions/class-6/hindi/", note: "New NCF book: 'Malhar' replaces Vasant." },
+  "6-Social Science": { book: "Exploring Society: India and Beyond", ys: "https://www.tiwariacademy.com/ncert-solutions/class-6/social-science/", note: "New single integrated Social Science book." },
+  "6-Sanskrit": { book: "Deepakam", ys: "https://www.tiwariacademy.com/ncert-solutions/class-6/sanskrit/", note: "New NCF book: 'Deepakam' replaces Ruchira." },
+
+  "7-Maths": { book: "Ganita Prakash (Part I & II)", ys: "https://www.tiwariacademy.com/ncert-solutions/class-7/maths/", note: "New NCF book in two parts (8 + 7 chapters)." },
+  "7-Science": { book: "Curiosity", ys: "https://www.tiwariacademy.com/ncert-solutions/class-7/science/" },
+  "7-English": { book: "Poorvi", ys: "https://www.tiwariacademy.com/ncert-solutions/class-7/english/" },
+  "7-Hindi": { book: "Malhar", ys: "https://www.tiwariacademy.com/ncert-solutions/class-7/hindi/" },
+  "7-Social Science": { book: "Exploring Society: India and Beyond (I & II)", ys: "https://www.tiwariacademy.com/ncert-solutions/class-7/social-science/", note: "Two parts (12 + 8 chapters)." },
+  "7-Sanskrit": { book: "Deepakam", ys: "https://www.tiwariacademy.com/ncert-solutions/class-7/sanskrit/" },
+
+  "8-Maths": { book: "Ganita Prakash (Part I & II)", ys: "https://www.tiwariacademy.com/ncert-solutions/class-8/maths/", note: "Two parts, 7 chapters each." },
+  "8-Science": { book: "Curiosity", ys: "https://www.tiwariacademy.com/ncert-solutions/class-8/science/" },
+  "8-English": { book: "Poorvi", ys: "https://www.tiwariacademy.com/ncert-solutions/class-8/english/" },
+  "8-Hindi": { book: "Malhar", ys: "https://www.tiwariacademy.com/ncert-solutions/class-8/hindi/" },
+  "8-Social Science": { book: "Exploring Society: India and Beyond (I & II)", ys: "https://www.tiwariacademy.com/ncert-solutions/class-8/social-science/", note: "Two parts (7 + 8 chapters)." },
+  "8-Sanskrit": { book: "Deepakam", ys: "https://www.tiwariacademy.com/ncert-solutions/class-8/sanskrit/" }
+};
+
+/* CHAPTERS + RESOURCES — Class 9 (all-new NCF-SE 2023 books from 2026-27) */
+const DATA_9 = {
+  9: [
+    { n: "Maths", b: "Ganita Manjari (Part I & II)", u: [
+      ["I", "Part I", ["Orienting Yourself: The Use of Coordinates","Introduction to Linear Polynomials","The World of Numbers","Exploring Algebraic Identities","I'm Up and Down, and Round and Round","Measuring Space: Perimeter and Area","The Mathematics of Maybe: Introduction to Probability","Predicting What Comes Next: Exploring Sequences and Progressions"]],
+      ["II", "Part II", ["Propositions and their Converses","How Quantities Combine: Understanding Data","The World of Algorithms","Quadrilaterals","Two Variables, One Line","Math of Space: Surface Area and Volume"]]
+    ]},
+    { n: "Science", b: "Exploration", u: [
+      ["", "Chapters", ["Exploration: Entering the World of Secondary Science","Cell: The Building Block of Life","Tissues in Action","Describing Motion Around Us","Exploring Mixtures and their Separation","How Forces Affect Motion","Work, Energy, and Simple Machines","Journey Inside the Atom","Atomic Foundations of Matter","Sound Waves: Characteristics and Applications","Reproduction: How Life Continues","Patterns in Life: Diversity and Classification","Earth as a System: Energy, Matter, and Life"]]
+    ]},
+    { n: "English", b: "Kaveri", u: [
+      ["", "Units (prose + poem)", ["How I Taught My Grandmother to Read (+ poem: Bharat Our Land)","The Pot Maker (+ poem: Gifts of Grace: Honouring Our Vocations)","Winds of Change (+ poem: Canvas of Soil)","Vitamin-M (+ poem: I Cannot Remember My Mother)","The World of Limitless Possibilities (+ poem: Nine Gold Medals)","Twin Melodies (+ poem: A Friend Found in Music)","Carrier of Words (+ poem: Words)","Follow That Dream (+ poem: Believe in Yourself)"]]
+    ]},
+    { n: "Hindi", b: "Ganga", u: [
+      ["1", "गद्य खंड", ["दो बैलों की कथा (प्रेमचंद)","क्या लिखूँ? (पदुमलाल पुन्नालाल बख्शी)","संवादहीन (शेखर जोशी)","ऐसी भी बातें होती हैं (यतींद्र मिश्र)","आखिरी चट्टान तक (मोहन राकेश)","रीढ़ की हड्डी (जगदीशचंद्र माथुर)","मैं और मेरा देश (कन्हैयालाल मिश्र 'प्रभाकर')"]],
+      ["2", "काव्य खंड", ["पद (रैदास)","राम-लक्ष्मण-परशुराम संवाद (तुलसीदास)","भारति, जय, विजयकरे! (निराला)","झाँसी की रानी (सुभद्रा कुमारी चौहान)","घर की याद (भवानीप्रसाद मिश्र)"]]
+    ]},
+    { n: "Social Science", b: "Understanding Society: India and Beyond (Part I & II)", u: [
+      ["I", "Part I", ["Understanding Social Science","Shaping of the Earth's Surface","Atmosphere and Climate","Early Humans and Beginning of Civilisation","State and Society up to 1000 CE","Democracy","Elections","Building Blocks in Economics: The Problem of Choice","The Price Puzzle: What Drives the Market"]],
+      ["II", "Part II", ["Oceans and Life","Life on Earth","Resistance and Resilience (1000–1700 CE)","Governance and Public Policy","Managing Your Personal Finances","From Ideas to Startups"]]
+    ]},
+    { n: "Sanskrit", b: "Sharada", u: [
+      ["", "पाठ", ["सत्यं शिवं सुन्दरं संस्कृतम्","सुखस्य मूलं धर्मः धर्मस्य मूलम् अर्थः","आत्मवत्सर्वभूतेषु यः पश्यति सः पण्डितः","न खलु वयस्तेजसो हेतुः","एषा सा कृतकबुद्धिः मानवबुद्धेः सहकरी","मनःपूतं समाचरेत्","उपायं चिन्तयेत् प्राज्ञस्तथापायं च चिन्तयेत्","अन्नाद् आनन्दं प्रति","कृतं प्रतिकृतं भूयादेष धर्मः सनातनः","णमो अरिहन्ताणम्","वर्णोच्चारण-शिक्षा २"]]
+    ]}
+  ]
+};
+
+const RES_9 = {
+  "9-Maths": { book: "Ganita Manjari (I & II)", ys: "https://www.tiwariacademy.com/ncert-solutions/class-9/maths/", note: "Brand-new 2026-27 book: old Class 9 Maths chapters are no longer in the syllabus." },
+  "9-Science": { book: "Exploration", note: "Brand-new 2026-27 book (replaces the old Science book)." },
+  "9-English": { book: "Kaveri", note: "Brand-new 2026-27 book (replaces Beehive & Moments)." },
+  "9-Hindi": { book: "Ganga", note: "Brand-new 2026-27 book (replaces Kshitij, Kritika, Sparsh, Sanchayan)." },
+  "9-Social Science": { book: "Understanding Society: India and Beyond (I & II)", note: "Brand-new integrated 2026-27 book in two parts." },
+  "9-Sanskrit": { book: "Sharada", note: "Brand-new 2026-27 book (replaces Shemushi)." }
+};
+
+/* CHAPTERS + RESOURCES — Class 10 (current rationalised NCERT books, 2026-27) */
+const DATA_10 = {
+  10: [
+    { n: "Maths", b: "Mathematics", u: [
+      ["", "Chapters", ["Real Numbers","Polynomials","Pair of Linear Equations in Two Variables","Quadratic Equations","Arithmetic Progressions","Triangles","Coordinate Geometry","Introduction to Trigonometry","Some Applications of Trigonometry","Circles","Areas Related to Circles","Surface Areas and Volumes","Statistics","Probability"]]
+    ]},
+    { n: "Science", b: "Science", u: [
+      ["", "Chapters", ["Chemical Reactions and Equations","Acids, Bases and Salts","Metals and Non-metals","Carbon and its Compounds","Life Processes","Control and Coordination","How do Organisms Reproduce?","Heredity","Light – Reflection and Refraction","The Human Eye and the Colourful World","Electricity","Magnetic Effects of Electric Current","Our Environment"]]
+    ]},
+    { n: "English", b: "First Flight + Footprints Without Feet", u: [
+      ["A", "First Flight – Prose", ["A Letter to God","Nelson Mandela: Long Walk to Freedom","Two Stories about Flying","From the Diary of Anne Frank","Glimpses of India","Mijbil the Otter","Madam Rides the Bus","The Sermon at Benares","The Proposal (Play)"]],
+      ["B", "First Flight – Poetry", ["Dust of Snow","Fire and Ice","A Tiger in the Zoo","How to Tell Wild Animals","The Ball Poem","Amanda!","The Trees","Fog","The Tale of Custard the Dragon","For Anne Gregory"]],
+      ["C", "Footprints Without Feet", ["A Triumph of Surgery","The Thief's Story","The Midnight Visitor","A Question of Trust","Footprints without Feet","The Making of a Scientist","The Necklace","Bholi","The Book That Saved the Earth"]]
+    ]},
+    { n: "Hindi A", b: "क्षितिज भाग 2 + कृतिका भाग 2", u: [
+      ["A", "क्षितिज – काव्य खंड", ["सूरदास – पद","तुलसीदास – राम-लक्ष्मण-परशुराम संवाद","जयशंकर प्रसाद – आत्मकथ्य","निराला – उत्साह, अट नहीं रही है","नागार्जुन – यह दंतुरित मुसकान, फसल","मंगलेश डबराल – संगतकार"]],
+      ["B", "क्षितिज – गद्य खंड", ["स्वयं प्रकाश – नेताजी का चश्मा","रामवृक्ष बेनीपुरी – बालगोबिन भगत","यशपाल – लखनवी अंदाज़","मन्नू भंडारी – एक कहानी यह भी","यतीन्द्र मिश्र – नौबतखाने में इबादत","भदंत आनंद कौसल्यायन – संस्कृति"]],
+      ["C", "कृतिका भाग 2", ["माता का आँचल (शिवपूजन सहाय)","साना-साना हाथ जोड़ि… (मधु कांकरिया)","मैं क्यों लिखता हूँ? (अज्ञेय)"]]
+    ]},
+    { n: "Hindi B", b: "स्पर्श भाग 2 + संचयन भाग 2", u: [
+      ["A", "स्पर्श – काव्य खंड", ["कबीर – साखी","मीरा – पद","मैथिलीशरण गुप्त – मनुष्यता","सुमित्रानंदन पंत – पर्वत प्रदेश में पावस","वीरेन्द्र मिश्र – तोप","कैफ़ी आज़मी – कर चले हम फ़िदा","रवीन्द्रनाथ ठाकुर – आत्मत्राण"]],
+      ["B", "स्पर्श – गद्य खंड", ["बड़े भाई साहब","डायरी का एक पन्ना","तताँरा-वामीरो कथा","तीसरी कसम के शिल्पकार शैलेंद्र","अब कहाँ दूसरे के दुख से दुखी होने वाले","पतझर में टूटी पत्तियाँ","कारतूस"]],
+      ["C", "संचयन भाग 2", ["हरिहर काका","सपनों के-से दिन","टोपी शुक्ला"]]
+    ]},
+    { n: "Social Science", b: "History + Geography + Political Science + Economics", u: [
+      ["A", "History – India and the Contemporary World II", ["The Rise of Nationalism in Europe","Nationalism in India","The Making of a Global World","The Age of Industrialisation","Print Culture and the Modern World"]],
+      ["B", "Geography – Contemporary India II", ["Resources and Development","Forest and Wildlife Resources","Water Resources","Agriculture","Minerals and Energy Resources","Manufacturing Industries","Lifelines of National Economy"]],
+      ["C", "Political Science – Democratic Politics II", ["Power Sharing","Federalism","Gender, Religion and Caste","Political Parties","Outcomes of Democracy"]],
+      ["D", "Economics – Understanding Economic Development", ["Development","Sectors of the Indian Economy","Money and Credit","Globalisation and the Indian Economy","Consumer Rights"]]
+    ]},
+    { n: "Sanskrit", b: "शेमुषी द्वितीयो भागः", u: [
+      ["", "पाठ", ["शुचिपर्यावरणम्","बुद्धिर्बलवती सदा","शिशुलालनम्","जननी तुल्यवत्सला","सुभाषितानि","सौहार्दं प्रकृतेः शोभा","विचित्रः साक्षी","सूक्तयः","भूकम्पविभीषिका","अन्योक्तयः"]]
+    ]}
+  ]
+};
+
+const YS10 = "https://www.tiwariacademy.com/ncert-solutions/class-10/";
+const LCB10 = "https://www.learncbse.in/";
+const RES_10 = {
+  "10-Maths": { book: "Mathematics", ys: YS10 + "maths/", note: "2026-27 pattern: only the exercises prescribed by the rationalised syllabus are solved in board exams.", perChapter: (n) => YS10 + "maths/chapter-" + n + "/" },
+  "10-Science": { book: "Science", ys: YS10 + "science/", perChapter: (n) => YS10 + "science/chapter-" + n + "/", note: "13 chapters in the current rationalised edition." },
+  "10-English": { book: "First Flight + Footprints Without Feet", ys: YS10 + "english/", lc: LCB10 + "ncert-solutions-for-class-10-english/", note: "First Flight has 9 prose + 10 poems; Footprints Without Feet has 9 stories (current edition)." },
+  "10-Hindi A": { book: "क्षितिज 2 + कृतिका 2", ys: YS10 + "hindi/", note: "Course A (002): Kshitij Part 2 (12 chapters) + Kritika Part 2 (3 chapters)." },
+  "10-Hindi B": { book: "स्पर्श 2 + संचयन 2", ys: YS10 + "hindi/", note: "Course B (085): Sparsh Part 2 (7 poems + 7 prose) + Sanchayan Part 2 (3 chapters)." },
+  "10-Social Science": { book: "History, Geography, Political Science, Economics", ys: YS10 + "social-science/", lc: LCB10 + "ncert-solutions-for-class-10-social-science/", note: "Four books: History (5 ch), Geography (7 ch), Political Science (5 ch), Economics (5 ch)." },
+  "10-Sanskrit": { book: "शेमुषी भाग 2", ys: YS10 + "sanskrit/", note: "Shemushi Part 2 – 10 lessons (revised edition)." }
+};
+
+/* CHAPTERS + RESOURCES — Class 11 (current NCERT books; new books only from 2027-28) */
+const DATA_11 = {
+  11: [
+    { n: "Physics", b: "Physics Part I & II", u: [
+      ["I", "Part I", ["Units and Measurements","Motion in a Straight Line","Motion in a Plane","Laws of Motion","Work, Energy and Power","System of Particles and Rotational Motion","Gravitation"]],
+      ["II", "Part II", ["Mechanical Properties of Solids","Mechanical Properties of Fluids","Thermal Properties of Matter","Thermodynamics","Kinetic Theory","Oscillations","Waves"]]
+    ]},
+    { n: "Chemistry", b: "Chemistry Part I & II", u: [
+      ["I", "Part I", ["Some Basic Concepts of Chemistry","Structure of Atom","Classification of Elements and Periodicity in Properties","Chemical Bonding and Molecular Structure","Chemical Thermodynamics","Equilibrium"]],
+      ["II", "Part II", ["Redox Reactions","Organic Chemistry: Some Basic Principles and Techniques","Hydrocarbons"]]
+    ]},
+    { n: "Maths", b: "Mathematics", u: [
+      ["", "Chapters", ["Sets","Relations and Functions","Trigonometric Functions","Complex Numbers and Quadratic Equations","Linear Inequalities","Permutations and Combinations","Binomial Theorem","Sequences and Series","Straight Lines","Conic Sections","Introduction to Three Dimensional Geometry","Limits and Derivatives","Statistics","Probability"]]
+    ]},
+    { n: "Biology", b: "Biology", u: [
+      ["", "Chapters", ["The Living World","Biological Classification","Plant Kingdom","Animal Kingdom","Morphology of Flowering Plants","Anatomy of Flowering Plants","Structural Organisation in Animals","Cell: The Unit of Life","Biomolecules","Cell Cycle and Cell Division","Photosynthesis in Higher Plants","Respiration in Plants","Plant Growth and Development","Breathing and Exchange of Gases","Body Fluids and Circulation","Excretory Products and their Elimination","Locomotion and Movement","Neural Control and Coordination","Chemical Coordination and Integration"]]
+    ]},
+    { n: "English", b: "Hornbill + Snapshots", u: [
+      ["A", "Hornbill – Prose", ["The Portrait of a Lady","We're Not Afraid to Die… if We Can All Be Together","Discovering Tut: the Saga Continues","The Adventure","Silk Road"]],
+      ["B", "Hornbill – Poetry", ["A Photograph","The Laburnum Top","The Voice of the Rain","Childhood","Father to Son"]],
+      ["C", "Snapshots (Supplementary)", ["The Summer of the Beautiful White Horse","The Address","Mother's Day (Play)","Birth","The Tale of Melon City"]]
+    ]},
+    { n: "Hindi", b: "आरोह भाग 1 + वितान भाग 1", u: [
+      ["", "Chapters", ["आरोह भाग 1 (पद्य + गद्य) और वितान भाग 1 की पूरी पाठ-सूची — देखें आधिकारिक पाठ्यक्रम (CBSE 2026-27)"]]
+    ]},
+    { n: "Accountancy", b: "Financial Accounting Part I + Accountancy Part II", u: [
+      ["I", "Part I", ["Introduction to Accounting","Theory Base of Accounting","Recording of Transactions – I","Recording of Transactions – II","Bank Reconciliation Statement","Trial Balance and Rectification of Errors","Depreciation, Provisions and Reserves"]],
+      ["II", "Part II", ["Financial Statements – I","Financial Statements – II"]]
+    ]},
+    { n: "Business Studies", b: "Business Studies", u: [
+      ["", "Chapters", ["Business, Trade and Commerce","Forms of Business Organisation","Private, Public and Global Enterprises","Business Services","Emerging Modes of Business","Social Responsibilities of Business and Business Ethics","Formation of a Company","Sources of Business Finance","Small Business","Internal Trade","International Business"]]
+    ]},
+    { n: "Economics", b: "Statistics for Economics + Indian Economic Development", u: [
+      ["A", "Statistics for Economics", ["Introduction","Collection of Data","Organisation of Data","Presentation of Data","Measures of Central Tendency","Measures of Dispersion","Correlation","Index Numbers"]],
+      ["B", "Indian Economic Development", ["Indian Economy on the Eve of Independence","Indian Economy 1950–1990","Liberalisation, Privatisation and Globalisation: An Appraisal","Poverty","Human Capital Formation in India","Rural Development","Employment: Growth, Informalisation and Other Issues","Infrastructure","Environment and Sustainable Development","Comparative Development Experiences of India and Its Neighbours"]]
+    ]},
+    { n: "History", b: "Themes in World History", u: [
+      ["", "Themes", ["Writing and City Life","An Empire Across Three Continents","Nomadic Empires","The Three Orders","Changing Cultural Traditions","Displacing Indigenous Peoples","Paths to Modernisation"]]
+    ]},
+    { n: "Geography", b: "Fundamentals of Physical Geography + India: Physical Environment", u: [
+      ["A", "Fundamentals of Physical Geography", ["Geography as a Discipline","The Origin and Evolution of the Earth","Interior of the Earth","Distribution of Oceans and Continents","Geomorphic Processes","Landforms and their Evolution","Composition and Structure of Atmosphere","Solar Radiation, Heat Balance and Temperature","Atmospheric Circulations and Weather Systems","Water in the Atmosphere","World Climate and Climate Change","Water (Oceans)","Movements of Ocean Water","Biodiversity and Conservation"]],
+      ["B", "India: Physical Environment", ["India – Location","Structure and Physiography","Drainage System","Climate","Natural Vegetation","Natural Hazards and Disasters"]]
+    ]},
+    { n: "Political Science", b: "Indian Constitution at Work + Political Theory", u: [
+      ["A", "Indian Constitution at Work", ["Constitution: Why and How?","Rights in the Indian Constitution","Election and Representation","Executive","Legislature","Judiciary","Federalism","Local Governments","Constitution as a Living Document","The Philosophy of the Constitution"]],
+      ["B", "Political Theory", ["Political Theory: An Introduction","Freedom","Equality","Social Justice","Rights","Citizenship","Nationalism","Secularism"]]
+    ]}
+  ]
+};
+
+const YS11 = "https://www.tiwariacademy.com/ncert-solutions/class-11/";
+const RES_11 = {
+  "11-Physics": { book: "Physics I & II", ys: YS11 + "physics/", perChapter: (n) => YS11 + "physics/chapter-" + n + "/" },
+  "11-Chemistry": { book: "Chemistry I & II", ys: YS11 + "chemistry/", perChapter: (n) => YS11 + "chemistry/chapter-" + n + "/" },
+  "11-Maths": { book: "Mathematics", ys: YS11 + "maths/", perChapter: (n) => YS11 + "maths/chapter-" + n + "/" },
+  "11-Biology": { book: "Biology", ys: YS11 + "biology/", perChapter: (n) => YS11 + "biology/chapter-" + n + "/" },
+  "11-English": { book: "Hornbill + Snapshots", ys: YS11 + "english/" },
+  "11-Hindi": { book: "आरोह 1 + वितान 1", ys: YS11 + "hindi/" },
+  "11-Accountancy": { book: "Financial Accounting I + II", ys: YS11 + "accountancy/" },
+  "11-Business Studies": { book: "Business Studies", ys: YS11 + "business-studies/" },
+  "11-Economics": { book: "Statistics + Indian Economic Development", ys: YS11 + "economics/" },
+  "11-History": { book: "Themes in World History", ys: YS11 + "history/" },
+  "11-Geography": { book: "Fundamentals + India: Physical Environment", ys: YS11 + "geography/" },
+  "11-Political Science": { book: "Indian Constitution at Work + Political Theory", ys: YS11 + "political-science/" }
+};
+
+/* CHAPTERS + RESOURCES — Class 12 (current rationalised NCERT books, 2026-27 board) */
+const DATA_12 = {
+  12: [
+    { n: "Physics", b: "Physics Part I & II", u: [
+      ["", "Chapters", ["Electric Charges and Fields","Electrostatic Potential and Capacitance","Current Electricity","Moving Charges and Magnetism","Magnetism and Matter","Electromagnetic Induction","Alternating Current","Electromagnetic Waves","Ray Optics and Optical Instruments","Wave Optics","Dual Nature of Radiation and Matter","Atoms","Nuclei","Semiconductor Electronics: Materials, Devices and Simple Circuits"]]
+    ]},
+    { n: "Chemistry", b: "Chemistry Part I & II", u: [
+      ["", "Chapters", ["Solutions","Electrochemistry","Chemical Kinetics","The d- and f-Block Elements","Coordination Compounds","Haloalkanes and Haloarenes","Alcohols, Phenols and Ethers","Aldehydes, Ketones and Carboxylic Acids","Amines","Biomolecules"]]
+    ]},
+    { n: "Maths", b: "Mathematics Part I & II", u: [
+      ["", "Chapters", ["Relations and Functions","Inverse Trigonometric Functions","Matrices","Determinants","Continuity and Differentiability","Application of Derivatives","Integrals","Application of Integrals","Differential Equations","Vector Algebra","Three Dimensional Geometry","Linear Programming","Probability"]]
+    ]},
+    { n: "Biology", b: "Biology", u: [
+      ["", "Chapters", ["Sexual Reproduction in Flowering Plants","Human Reproduction","Reproductive Health","Principles of Inheritance and Variation","Molecular Basis of Inheritance","Evolution","Human Health and Disease","Microbes in Human Welfare","Biotechnology: Principles and Processes","Biotechnology and its Applications","Organisms and Populations","Ecosystem","Biodiversity and Conservation"]]
+    ]},
+    { n: "English", b: "Flamingo + Vistas", u: [
+      ["A", "Flamingo – Prose", ["The Last Lesson","Lost Spring","Deep Water","The Rattrap","Indigo","Poets and Pancakes","The Interview","Going Places"]],
+      ["B", "Flamingo – Poetry", ["My Mother at Sixty-six","An Elementary School Classroom in a Slum","Keeping Quiet","A Thing of Beauty","A Roadside Stand","Aunt Jennifer's Tigers"]],
+      ["C", "Vistas (Supplementary)", ["The Third Level","The Tiger King","Journey to the End of the Earth","The Enemy","Should Wizard Hit Mommy?","On the Face of It","Evans Tries an O-level","Memories of Childhood","The Cutting of My Long Hair / We Too are Human Beings"]]
+    ]},
+    { n: "Accountancy", b: "Accountancy Part I & II", u: [
+      ["I", "Part I – Partnership", ["Accounting for Partnership: Basic Concepts","Reconstitution of a Partnership Firm: Admission of a Partner","Reconstitution of a Partnership Firm: Retirement or Death of a Partner","Dissolution of Partnership Firm"]],
+      ["II", "Part II – Company Accounts & Analysis", ["Accounting for Share Capital","Issue and Redemption of Debentures","Financial Statements of a Company","Analysis of Financial Statements","Accounting Ratios","Cash Flow Statement"]]
+    ]},
+    { n: "Business Studies", b: "Business Studies Part I & II", u: [
+      ["I", "Part I – Principles & Functions of Management", ["Nature and Significance of Management","Principles of Management","Business Environment","Planning","Organising","Staffing","Directing","Controlling"]],
+      ["II", "Part II – Business Finance & Marketing", ["Financial Management","Financial Markets","Marketing","Consumer Protection"]]
+    ]},
+    { n: "Economics", b: "Introductory Macroeconomics + Indian Economic Development", u: [
+      ["A", "Macroeconomics", ["Introduction","National Income Accounting","Money and Banking","Determination of Income and Employment","Government Budget and the Economy","Open Economy Macroeconomics"]],
+      ["B", "Indian Economic Development", ["Indian Economy on the Eve of Independence","Indian Economy 1950–1990","Liberalisation, Privatisation and Globalisation: An Appraisal","Human Capital Formation in India","Rural Development","Employment: Growth, Informalisation and Other Issues","Environment and Sustainable Development","Comparative Development Experiences of India and Its Neighbours"]]
+    ]},
+    { n: "History", b: "Themes in Indian History Part I, II, III", u: [
+      ["I", "Part I", ["Bricks, Beads and Bones: The Harappan Civilisation","Kings, Farmers and Towns: Early States and Economies","Kinship, Caste and Class: Early Societies","Thinkers, Beliefs and Buildings: Cultural Developments"]],
+      ["II", "Part II", ["Through the Eyes of Travellers: Perceptions of Society","Bhakti-Sufi Traditions: Changes in Religious Beliefs and Devotional Texts","An Imperial Capital: Vijayanagara"]],
+      ["III", "Part III", ["Colonialism and the Countryside: Exploring Official Archives","Rebels and the Raj: The Revolt of 1857 and its Representations","Mahatma Gandhi and the Nationalist Movement: Civil Disobedience and Beyond","Framing the Constitution: The Beginning of a New Era"]]
+    ]},
+    { n: "Geography", b: "Fundamentals of Human Geography + India: People and Economy", u: [
+      ["A", "Fundamentals of Human Geography", ["Human Geography: Nature and Scope","The World Population: Distribution, Density and Growth","Human Development","Primary Activities","Secondary Activities","Tertiary and Quaternary Activities","Transport, Communication and Trade","International Trade"]],
+      ["B", "India: People and Economy", ["Population: Distribution, Density, Growth and Composition","Human Settlements","Land Resources and Agriculture","Water Resources","Mineral and Energy Resources","Planning and Sustainable Development in Indian Context","Transport and Communication","International Trade","Geographical Perspective on Selected Issues and Problems"]]
+    ]},
+    { n: "Political Science", b: "Contemporary World Politics + Politics in India Since Independence", u: [
+      ["A", "Contemporary World Politics", ["The End of Bipolarity","Contemporary Centres of Power","Contemporary South Asia","International Organisations","Security in the Contemporary World","Environment and Natural Resources","Globalisation"]],
+      ["B", "Politics in India Since Independence", ["Challenges of Nation Building","Era of One-party Dominance","Politics of Planned Development","India's External Relations","Challenges to and Restoration of the Congress System","The Crisis of Democratic Order","Regional Aspirations","Recent Developments in Indian Politics"]]
+    ]}
+  ]
+};
+
+const YS12 = "https://www.tiwariacademy.com/ncert-solutions/class-12/";
+const RES_12 = {
+  "12-Physics": { book: "Physics I & II", ys: YS12 + "physics/", perChapter: (n) => YS12 + "physics/chapter-" + n + "/" },
+  "12-Chemistry": { book: "Chemistry I & II", ys: YS12 + "chemistry/", perChapter: (n) => YS12 + "chemistry/chapter-" + n + "/", note: "Rationalised edition has 10 chapters for the 2026-27 board exam." },
+  "12-Maths": { book: "Mathematics I & II", ys: YS12 + "maths/", perChapter: (n) => YS12 + "maths/chapter-" + n + "/" },
+  "12-Biology": { book: "Biology", ys: YS12 + "biology/", perChapter: (n) => YS12 + "biology/chapter-" + n + "/" },
+  "12-English": { book: "Flamingo + Vistas", ys: YS12 + "english/" },
+  "12-Accountancy": { book: "Accountancy I & II", ys: YS12 + "accountancy/" },
+  "12-Business Studies": { book: "Business Studies I & II", ys: YS12 + "business-studies/", note: "Financial Markets chapter is NOT in the current 11-chapter rationalised edition." },
+  "12-Economics": { book: "Macroeconomics + Indian Economic Development", ys: YS12 + "economics/" },
+  "12-History": { book: "Themes in Indian History I–III", ys: YS12 + "history/" },
+  "12-Geography": { book: "Fundamentals of Human Geography + India: People and Economy", ys: YS12 + "geography/" },
+  "12-Political Science": { book: "Contemporary World Politics + Politics in India Since Independence", ys: YS12 + "political-science/" }
+};
+
+const SOLUTIONS = {};
+
+/* FULL SOLUTIONS — Class 10 Science, Chapter 1: Chemical Reactions and Equations (2026-27 edition) */
+
+
+SOLUTIONS["10::Science::Chemical Reactions and Equations"] = {
+  sub: "Science • Chapter 1 • Complete NCERT Solutions (Intext + Exercise + Extra)",
+  chips: ["Intext Questions", "Exercise Q1–20", "Extra MCQs", "Exam Tips"],
+  sections: [
+    { h: "📘 Intext Questions — Set 1 (Activity 1.1 section)", qas: [
+      { q: "Why should a magnesium ribbon be cleaned before burning in air?", a: `<p>Magnesium ribbon is cleaned with sandpaper before burning because it gets coated with a thin layer of <b>magnesium oxide (MgO)</b> on exposure to air. This oxide layer prevents magnesium from coming in contact with oxygen and stops it from burning. Rubbing with sandpaper removes the oxide layer so that fresh, shiny magnesium is exposed and burns with a dazzling white flame.</p>` }
+    ]},
+    { h: "📘 Intext Questions — Set 2 (Writing chemical equations)", qas: [
+      { q: "Write the balanced equation for the following chemical reactions:\n(i) Hydrogen + Chlorine → Hydrogen chloride\n(ii) Barium chloride + Aluminium sulphate → Barium sulphate + Aluminium chloride\n(iii) Sodium + Water → Sodium hydroxide + Hydrogen", a: `<div class="eq">(i) H₂(g) + Cl₂(g) → 2HCl(g)</div><div class="eq">(ii) 3BaCl₂(aq) + Al₂(SO₄)₃(aq) → 3BaSO₄(s)↓ + 2AlCl₃(aq)</div><div class="eq">(iii) 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)↑</div><p>Count the atoms on both sides in each equation — they are equal, so each equation is balanced.</p>` },
+      { q: "Write a balanced chemical equation with state symbols for the following reactions:\n(i) Solutions of barium chloride and sodium sulphate in water react to give insoluble barium sulphate and the solution of sodium chloride.\n(ii) Sodium hydroxide solution (in water) reacts with hydrochloric acid solution (in water) to produce sodium chloride solution and water.", a: `<div class="eq">(i) BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s)↓ + 2NaCl(aq)</div><div class="eq">(ii) NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l)</div><p>The down arrow (↓) shows that BaSO₄ separates out as a white precipitate.</p>` }
+    ]},
+    { h: "📘 Intext Questions — Set 3 (Decomposition reactions)", qas: [
+      { q: "A solution of a substance 'X' is used for testing carbon dioxide.\n(a) Identify 'X'.\n(b) Write the equation for its reaction with carbon dioxide.\n(c) What type of reaction is this?", a: `<p><b>(a)</b> 'X' is <b>calcium hydroxide, Ca(OH)₂</b> — its clear solution in water is called <b>lime water</b>, which is used to test carbon dioxide.</p><div class="eq">(b) Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s)↓ + H₂O(l)</div><p>Lime water turns milky because insoluble calcium carbonate (CaCO₃) is formed.</p><p><b>(c)</b> It is a <b>double displacement (precipitation) reaction</b> — calcium and hydrogen exchange partners, and an insoluble solid is formed.</p>` },
+      { q: "Write equations for the reactions of:\n(i) iron with steam\n(ii) calcium and potassium with water", a: `<div class="eq">(i) 3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)</div><p>Iron reacts with steam to form iron(II,III) oxide (magnetite) and hydrogen gas.</p><div class="eq">(ii) Ca(s) + 2H₂O(l) → Ca(OH)₂(aq) + H₂(g)↑</div><div class="eq">2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g)↑ + heat</div><p>Calcium floats on water (the gas sticks to its surface) while potassium catches fire — the reaction is so exothermic. Both are displacement reactions.</p>` }
+    ]},
+    { h: "📘 Intext Questions — Set 4 (Balance & identify)", qas: [
+      { q: "Write the balanced chemical equations for the following reactions:\n(a) Calcium hydroxide + Carbon dioxide → Calcium carbonate + water\n(b) Zinc + Silver nitrate → Zinc nitrate + Silver\n(c) Aluminium + Copper chloride → Aluminium chloride + Copper\n(d) Barium chloride + Potassium sulphate → Barium sulphate + Potassium chloride", a: `<div class="eq">(a) Ca(OH)₂ + CO₂ → CaCO₃ + H₂O</div><div class="eq">(b) Zn(s) + 2AgNO₃(aq) → Zn(NO₃)₂(aq) + 2Ag(s)</div><div class="eq">(c) 2Al(s) + 3CuCl₂(aq) → 2AlCl₃(aq) + 3Cu(s)</div><div class="eq">(d) BaCl₂(aq) + K₂SO₄(aq) → BaSO₄(s)↓ + 2KCl(aq)</div><p>(a) and (d) are double displacement reactions; (b) and (c) are displacement reactions.</p>` }
+    ]},
+    { h: "📘 Intext Questions — Set 5 (Effects of oxidation)", qas: [
+      { q: "What happens when white silver chloride is kept in sunlight?", a: `<p>White silver chloride decomposes in sunlight (photolytic decomposition) into grey metallic silver and chlorine gas:</p><div class="eq">2AgCl(s) —sunlight→ 2Ag(s) + Cl₂(g)</div><p>That is why silver chloride is stored in dark coloured bottles.</p>` },
+      { q: "Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s). What type of reaction is this?", a: `<p>It is a <b>displacement reaction</b> — more reactive iron displaces less reactive copper from copper sulphate solution. The blue colour of the solution fades to pale green and a brownish coating of copper appears on the iron.</p>` },
+      { q: "What happens when dilute hydrochloric acid is added to iron filings? Write the equation.", a: `<p>Iron displaces hydrogen from dilute hydrochloric acid and colourless hydrogen gas bubbles out (burns with a pop sound):</p><div class="eq">Fe(s) + 2HCl(dil.) → FeCl₂(aq) + H₂(g)↑</div><p>The type of reaction is displacement.</p>` },
+      { q: "Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s) + 2NaCl(aq). What type of reaction is this?", a: `<p>This is a <b>double displacement (precipitation) reaction</b>. Barium sulphate appears as a white, insoluble precipitate.</p>` },
+      { q: "Why does the colour of copper sulphate solution change when an iron nail is dipped in it?", a: `<p>Copper sulphate solution is blue because of Cu²⁺ ions. Iron is more reactive than copper, so it displaces copper:</p><div class="eq">Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)</div><p>Cu²⁺ ions are replaced by pale-green Fe²⁺ ions, so the blue colour changes to light green and reddish-brown copper deposits on the nail.</p>` },
+      { q: "Give an example of a double displacement reaction other than the one given in Activity 1.10.", a: `<div class="eq">AgNO₃(aq) + NaCl(aq) → AgCl(s)↓ + NaNO₃(aq)</div><p>Silver chloride is obtained as a curdy white precipitate. (Pb(NO₃)₂ + 2KI → PbI₂↓ + 2KNO₃ — yellow precipitate — is another valid example.)</p>` },
+      { q: "Identify the substances that are oxidised and the substances that are reduced in the following reactions:\n(i) 4Na(s) + O₂(g) → 2Na₂O(s)\n(ii) CuO(s) + H₂(g) → Cu(s) + H₂O(l)", a: `<p><b>(i)</b> Sodium (Na) gains oxygen to form Na₂O, so <b>sodium is oxidised</b>. Oxygen gains sodium (an electropositive element), so <b>O₂ is reduced</b> (it acts as the oxidising agent).</p><p><b>(ii)</b> Hydrogen gains oxygen to form water, so <b>H₂ is oxidised</b> (it acts as reducing agent). CuO loses oxygen to give Cu, so <b>CuO is reduced</b>.</p>` }
+    ]},
+    { h: "✍️ NCERT Exercise — Questions 1 to 20", qas: [
+      { q: "Q1. Which of the statements about the reaction below are incorrect?\n2PbO(s) + C(s) → 2Pb(s) + CO₂(g)\n(a) Lead is getting reduced (b) Carbon dioxide is getting oxidised (c) Carbon is getting oxidised (d) Lead oxide is getting reduced\n(i) (a) and (b) (ii) (a) and (c) (iii) (a), (b) and (c) (iv) all", a: `<p><b>Answer: (i) (a) and (b).</b></p><p>(a) is incorrect — it is <b>lead oxide (PbO)</b> that is reduced to lead, not "lead". (b) is incorrect — carbon is oxidised to CO₂; carbon dioxide is the product and is not itself getting oxidised. (c) and (d) are correct statements.</p>` },
+      { q: "Q2. Fe₂O₃(s) + Al(s) → Al₂O₃(s) + Fe(s)\n(i) Balance the equation. (ii) Identify the substances oxidised and reduced.", a: `<div class="eq">(i) Fe₂O₃(s) + 2Al(s) → Al₂O₃(s) + 2Fe(l)</div><p><b>(ii)</b> Aluminium gains oxygen → <b>Al is oxidised</b> (reducing agent). Fe₂O₃ loses oxygen → <b>Fe₂O₃ is reduced</b> (oxidising agent). This is the thermite reaction.</p>` },
+      { q: "Q3. What happens when dilute hydrochloric acid is added to iron filings? Tick the correct answer.\n(a) Hydrogen gas and iron chloride are produced\n(b) Chlorine gas and iron hydroxide are produced\n(c) No reaction takes place\n(d) Iron salt and water are produced", a: `<p><b>Answer: (a) Hydrogen gas and iron chloride are produced.</b></p><div class="eq">Fe(s) + 2HCl(dil.) → FeCl₂(aq) + H₂(g)↑</div>` },
+      { q: "Q4. What is meant by a skeletal chemical equation? What does it represent? Using the equation for electrolytic decomposition of water, differentiate between a skeletal chemical equation and a balanced chemical equation.", a: `<p>A <b>skeletal equation</b> shows only the chemical formulae of reactants and products, without making the number of atoms equal on both sides. It represents only the direction of the reaction, not the law of conservation of mass.</p><p>Skeletal: H₂O(l) → H₂(g) + O₂(g) — atoms are not equal (2 H and 1 O on the left; 2 H and 2 O on the right).</p><div class="eq">Balanced: 2H₂O(l) —electricity→ 2H₂(g) + O₂(g)</div><p>In a balanced equation the number of atoms of each element is the same on both sides, so mass is conserved.</p>` },
+      { q: "Q5. What does one mean by exothermic and endothermic reactions? Give examples.", a: `<p><b>Exothermic reactions</b> release heat/energy along with the products.</p><div class="eq">CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l) + heat</div><div class="eq">CaO(s) + H₂O(l) → Ca(OH)₂(aq) + heat</div><p><b>Endothermic reactions</b> absorb energy (heat, light or electricity) from the surroundings.</p><div class="eq">CaCO₃(s) —heat→ CaO(s) + CO₂(g)</div>` },
+      { q: "Q6. Why is respiration considered an exothermic reaction? Explain.", a: `<p>During digestion, carbohydrates are broken down into glucose. Glucose combines with oxygen in the cells and is oxidised to carbon dioxide and water, releasing energy (ATP) used by the body:</p><div class="eq">C₆H₁₂O₆(aq) + 6O₂(g) → 6CO₂(g) + 6H₂O(l) + energy</div><p>Since energy (heat) is released in the process, respiration is an exothermic reaction.</p>` },
+      { q: "Q7. Why are decomposition reactions called the opposite of combination reactions? Write equations for these reactions.", a: `<p>In a <b>combination reaction</b> two or more substances combine to form a single product, while in a <b>decomposition reaction</b> a single compound breaks up into two or more simpler substances. Hence they are reverse of each other.</p><div class="eq">Combination: CaO(s) + H₂O(l) → Ca(OH)₂(aq)</div><div class="eq">Decomposition: CaCO₃(s) —heat→ CaO(s) + CO₂(g)</div>` },
+      { q: "Q8. Write one equation each for decomposition reactions where energy is supplied in the form of heat, light or electricity.", a: `<p><b>Heat (thermal decomposition):</b></p><div class="eq">2FeSO₄(s) —heat→ Fe₂O₃(s) + SO₂(g) + SO₃(g)</div><p><b>Light (photolytic decomposition):</b></p><div class="eq">2AgCl(s) —sunlight→ 2Ag(s) + Cl₂(g)</div><p><b>Electricity (electrolytic decomposition):</b></p><div class="eq">2H₂O(l) —electricity→ 2H₂(g) + O₂(g)</div>` },
+      { q: "Q9. What is the difference between displacement and double displacement reactions? Write equations for these reactions.", a: `<p><b>Displacement reaction:</b> a more reactive element displaces a less reactive element from its solution/compound.</p><div class="eq">Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)</div><p><b>Double displacement reaction:</b> two compounds exchange their ions to form two new compounds.</p><div class="eq">BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s)↓ + 2NaCl(aq)</div>` },
+      { q: "Q10. In the refining of silver, the recovery of silver from silver nitrate solution involved displacement by copper metal. Write down the reaction involved.", a: `<div class="eq">Cu(s) + 2AgNO₃(aq) → Cu(NO₃)₂(aq) + 2Ag(s)↓</div><p>Copper is more reactive than silver, so it displaces silver from silver nitrate; silver is deposited as a shining metal.</p>` },
+      { q: "Q11. What do you mean by a precipitation reaction? Explain by giving examples.", a: `<p>Any reaction in which an insoluble solid (precipitate) is formed by the mixing of two solutions is called a precipitation reaction. It is a kind of double displacement reaction.</p><div class="eq">BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s)↓ + 2NaCl(aq)</div><div class="eq">AgNO₃(aq) + NaCl(aq) → AgCl(s)↓ + NaNO₃(aq)</div><p>BaSO₄ (white) and AgCl (white, curdy) appear as precipitates.</p>` },
+      { q: "Q12. Explain the following in terms of gain or loss of oxygen with two examples each:\n(a) Oxidation (b) Reduction", a: `<p><b>(a) Oxidation — gain of oxygen:</b></p><div class="eq">2Cu(s) + O₂(g) —heat→ 2CuO(s)</div><div class="eq">CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)</div><p><b>(b) Reduction — loss of oxygen:</b></p><div class="eq">CuO(s) + H₂(g) —heat→ Cu(s) + H₂O(l)</div><div class="eq">ZnO(s) + C(s) → Zn(s) + CO(g)</div>` },
+      { q: "Q13. A shiny brown coloured element 'X' on heating in air becomes black in colour. Name the element 'X' and the black coloured compound formed.", a: `<p>'X' is <b>copper (Cu)</b> and the black compound is <b>copper(II) oxide (CuO)</b>.</p><div class="eq">2Cu(s) + O₂(g) —heat→ 2CuO(s)</div>` },
+      { q: "Q14. Why do we apply paint on iron articles?", a: `<p>Paint forms a protective coating and prevents iron from coming in contact with <b>air (oxygen)</b> and <b>moisture</b>, which are essential for rusting. Thus painting prevents corrosion of iron.</p>` },
+      { q: "Q15. Oil and fat containing food items are flushed with nitrogen. Why?", a: `<p>Nitrogen is an inert gas and does not react with food. Flushing with nitrogen removes oxygen from the pack, so fats and oils are not oxidised and the food does not become rancid (does not develop an unpleasant smell and taste).</p>` },
+      { q: "Q16. Explain the following terms with one example each: (a) Corrosion (b) Rancidity", a: `<p><b>(a) Corrosion:</b> the slow eating away of a metal surface by the action of air, moisture and other substances. Example: rusting of iron — a reddish-brown coating of hydrated iron(III) oxide forms on iron:</p><div class="eq">4Fe(s) + 3O₂(g) + xH₂O(l) → 2Fe₂O₃·xH₂O(s) (rust)</div><p>Other examples: black coating of Ag₂S on silver; green coating of basic copper carbonate on copper.</p><p><b>(b) Rancidity:</b> the oxidation of fats and oils in food, which gives an unpleasant smell and taste. Example: a packet of chips kept open for a long time turns oily and smells stale. It is prevented by adding antioxidants, flushing packets with nitrogen, using airtight containers and refrigeration.</p>` }
+    ]},
+    { h: "🎯 Extra Exam Practice — MCQs (with answers)", qas: [
+      { q: "The reaction Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s) is a/an:", a: `<p><b>Displacement reaction.</b> Iron, being more reactive, displaces copper from copper sulphate.</p>` },
+      { q: "2Pb(NO₃)₂(s) —heat→ 2PbO(s) + 4NO₂(g) + O₂(g). This reaction is an example of:", a: `<p><b>Thermal decomposition.</b> One compound breaks into three products on heating (brown NO₂ fumes are seen).</p>` },
+      { q: "In the reaction MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂, the substance oxidised is:", a: `<p><b>HCl (chloride ion)</b> — it loses hydrogen and is oxidised to Cl₂. MnO₂ is reduced to MnCl₂.</p>` },
+      { q: "Rancidity of food can be prevented by:", a: `<p><b>All of these</b> — adding antioxidants, flushing the pack with nitrogen, keeping food in airtight containers and refrigerating it.</p>` },
+      { q: "Which of the following is a combination reaction?", a: `<p><b>CaO + H₂O → Ca(OH)₂</b> — two substances combine to give a single product (slaked lime).</p>` },
+      { q: "A silver article turns black on keeping in air because of the formation of:", a: `<p><b>Silver sulphide (Ag₂S)</b>, formed by reaction of silver with sulphur compounds (like H₂S) present in air — a corrosion reaction.</p>` }
+    ]},
+    { h: "💡 Quick Revision — Key Points", qas: [
+      { q: "What are the 5 key must-knows from this chapter?", a: `<p><b>1.</b> A balanced equation has equal atoms of each element on both sides → obeys the law of conservation of mass.<br><b>2.</b> The five reaction types: combination, decomposition, displacement, double displacement (precipitation), oxidation–reduction (redox).<br><b>3.</b> In redox reactions, oxidation = gain of O / loss of H; reduction = loss of O / gain of H — they always occur together.<br><b>4.</b> Corrosion (e.g., rusting of iron) and rancidity (oxidation of fats/oils) are unwanted oxidation reactions in daily life.<br><b>5.</b> Exam favourites: balancing equations (Q2, Q5(c), Q8), why respiration is exothermic (Q6), and corrosion/rancidity (Q16).</p>` }
+    ]}
+  ]
+};
+
+/* FULL SOLUTIONS — Class 10 Maths, Chapter 1: Real Numbers (2026-27 rationalised: Ex 1.1 & 1.2) */
+
+
+SOLUTIONS["10::Maths::Real Numbers"] = {
+  sub: "Maths • Chapter 1 • Complete step-by-step NCERT Solutions (2026-27 pattern)",
+  chips: ["Ex 1.1 (7 Qs)", "Ex 1.2 (3 Qs)", "Important Board Qs", "Key Formulas"],
+  sections: [
+    { h: "✏️ Exercise 1.1 — Fundamental Theorem of Arithmetic (7 Questions)", qas: [
+      { q: "Q1. Express each number as a product of its prime factors:\n(i) 140\n(ii) 156\n(iii) 3825\n(iv) 5005\n(v) 7429", a: `<p><b>(i) 140</b> = 2 × 70 = 2 × 2 × 35 = 2 × 2 × 5 × 7 = <b>2² × 5 × 7</b></p><p><b>(ii) 156</b> = 2 × 78 = 2 × 2 × 39 = 2 × 2 × 3 × 13 = <b>2² × 3 × 13</b></p><p><b>(iii) 3825</b> = 3 × 3 × 5 × 5 × 17 = <b>3² × 5² × 17</b></p><p><b>(iv) 5005</b> = 5 × 7 × 11 × 13 = <b>5 × 7 × 11 × 13</b></p><p><b>(v) 7429</b> = 17 × 19 × 23 = <b>17 × 19 × 23</b></p>` },
+      { q: "Q2. Find the LCM and HCF of the following pairs of integers and verify that LCM × HCF = product of the two numbers:\n(i) 26 and 91\n(ii) 510 and 92\n(iii) 336 and 54", a: `<p><b>(i) 26 and 91:</b> 26 = 2 × 13, 91 = 7 × 13.<br>HCF = 13; LCM = 2 × 7 × 13 = 182.<br>Check: 13 × 182 = 2366 and 26 × 91 = 2366 ✓</p><p><b>(ii) 510 and 92:</b> 510 = 2 × 3 × 5 × 17; 92 = 2² × 23.<br>HCF = 2; LCM = 2² × 3 × 5 × 17 × 23 = 23460.<br>Check: 2 × 23460 = 46920 and 510 × 92 = 46920 ✓</p><p><b>(iii) 336 and 54:</b> 336 = 2⁴ × 3 × 7; 54 = 2 × 3³.<br>HCF = 2 × 3 = 6; LCM = 2⁴ × 3³ × 7 = 3024.<br>Check: 6 × 3024 = 18144 and 336 × 54 = 18144 ✓</p>` },
+      { q: "Q3. Find the LCM and HCF of the following integers by applying the prime factorisation method:\n(i) 12, 15 and 21\n(ii) 17, 23 and 29\n(iii) 8, 9 and 25", a: `<p><b>(i)</b> 12 = 2² × 3, 15 = 3 × 5, 21 = 3 × 7.<br>HCF = 3; LCM = 2² × 3 × 5 × 7 = <b>420</b>.</p><p><b>(ii)</b> 17, 23 and 29 are all prime — no common prime factor.<br>HCF = 1; LCM = 17 × 23 × 29 = <b>11,339</b>.</p><p><b>(iii)</b> 8 = 2³, 9 = 3², 25 = 5² — no common factor.<br>HCF = 1; LCM = 2³ × 3² × 5² = <b>1800</b>.</p>` },
+      { q: "Q4. Given that HCF (306, 657) = 9, find LCM (306, 657).", a: `<p>We know HCF × LCM = product of the numbers.</p><p>LCM = (306 × 657) ÷ HCF = (306 × 657) ÷ 9</p><p>306 ÷ 9 = 34, so LCM = 34 × 657 = <b>22,338</b>.</p>` },
+      { q: "Q5. Check whether 6ⁿ can end with the digit 0 for any natural number n.", a: `<p>If 6ⁿ were to end with the digit 0, it must be divisible by 10, i.e., by both 2 and 5. But 6ⁿ = (2 × 3)ⁿ = 2ⁿ × 3ⁿ — the only prime factors are 2 and 3. By the uniqueness of the Fundamental Theorem of Arithmetic, 5 can never be a prime factor of 6ⁿ. <b>So 6ⁿ can never end with digit 0 for any natural number n.</b></p>` },
+      { q: "Q6. Explain why 7 × 11 × 13 + 13 and 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 are composite numbers.", a: `<p><b>7 × 11 × 13 + 13</b> = 13 × (7 × 11 + 1) = 13 × 78 = 2 × 3 × 13². It has prime factors other than 1 and itself, so it is a <b>composite number</b>.</p><p><b>7 × 6 × 5 × 4 × 3 × 2 × 1 + 5</b> = 5 × (7 × 6 × 4 × 3 × 2 × 1 + 1) = 5 × 1009. Since it can be written as a product of two factors greater than 1 (5 and 1009, where 1009 is prime), it is also a <b>composite number</b>.</p>` },
+      { q: "Q7. There is a circular path around a sports field. Sonia takes 18 minutes to drive one round of the field, while Ravi takes 12 minutes for the same. Suppose they both start at the same point and at the same time, and go in the same direction. After how many minutes will they meet again at the starting point?", a: `<p>They meet again at the starting point after LCM(18, 12) minutes.</p><p>18 = 2 × 3², 12 = 2² × 3 → LCM = 2² × 3² = <b>36</b>.</p><p><b>They will meet again after 36 minutes.</b></p>` }
+    ]},
+    { h: "✏️ Exercise 1.2 — Irrational Numbers (3 Questions)", qas: [
+      { q: "Q1. Prove that √5 is irrational.", a: `<p><b>Proof (by contradiction):</b> Suppose √5 is rational, so √5 = a/b where a, b are coprime integers and b ≠ 0.</p><p>Then √5b = a → 5b² = a². So 5 divides a², which means 5 divides a (since 5 is prime). Let a = 5c.</p><p>Then 5b² = 25c² → b² = 5c². So 5 divides b², hence 5 divides b.</p><p>Now 5 divides both a and b — contradicting that a and b are coprime. Therefore our assumption is wrong and <b>√5 is irrational</b>. ∎</p>` },
+      { q: "Q2. Prove that 3 + 2√5 is irrational.", a: `<p>Suppose 3 + 2√5 = r is rational. Then 2√5 = r − 3 → √5 = (r − 3)/2.</p><p>Since rational numbers are closed under subtraction and division, (r − 3)/2 would be rational, so √5 would be rational. But √5 is irrational (proved in Q1) — a contradiction.</p><p>Hence <b>3 + 2√5 is irrational</b>. ∎</p>` },
+      { q: "Q3. Prove that the following are irrationals:\n(i) 1/√2\n(ii) 7√5\n(iii) 6 + √2", a: `<p><b>(i)</b> If 1/√2 were rational, say p/q, then √2 = q/p would be rational — but √2 is irrational. Contradiction. Hence <b>1/√2 is irrational</b>.</p><p><b>(ii)</b> If 7√5 were rational, then √5 = (rational)/7 would be rational — but √5 is irrational. Hence <b>7√5 is irrational</b>.</p><p><b>(iii)</b> If 6 + √2 were rational, then √2 = (rational) − 6 would be rational — but √2 is irrational. Hence <b>6 + √2 is irrational</b>.</p>` }
+    ]},
+    { h: "⭐ Important Board Questions (with solutions)", qas: [
+      { q: "Prove that √2 is irrational. (CBSE 2025, 2023)", a: `<p>Assume √2 = a/b with a, b coprime. Then 2b² = a² → 2 divides a² → 2 divides a. Let a = 2c → 2b² = 4c² → b² = 2c² → 2 divides b² → 2 divides b. So 2 divides both a and b — contradiction. Therefore <b>√2 is irrational</b>.</p>` },
+      { q: "Show that 6ⁿ cannot end with digit 0 for any natural number n. (CBSE 2023)", a: `<p>Any number ending with 0 is divisible by 10 = 2 × 5, so 5 must be a prime factor. But 6ⁿ = 2ⁿ × 3ⁿ has only prime factors 2 and 3. Hence 6ⁿ never ends with 0.</p>` },
+      { q: "Find the HCF and LCM of 72 and 120 using prime factorisation. (CBSE 2023)", a: `<p>72 = 2³ × 3², 120 = 2³ × 3 × 5.</p><p>HCF = 2³ × 3 = <b>24</b>; LCM = 2³ × 3² × 5 = <b>360</b>.</p><p>Check: 24 × 360 = 8640 = 72 × 120 ✓</p>` },
+      { q: "The traffic lights at three different road crossings change after every 48 s, 72 s and 108 s. If they change simultaneously at 7 a.m., at what time will they change together again? (CBSE 2020)", a: `<p>They change together after LCM(48, 72, 108) seconds.</p><p>48 = 2⁴ × 3, 72 = 2³ × 3², 108 = 2² × 3³ → LCM = 2⁴ × 3³ = 432 s = 7 min 12 s.</p><p><b>They change together again at 7:07:12 a.m.</b></p>` }
+    ]},
+    { h: "📐 Key Formulas & Concepts", qas: [
+      { q: "Formula sheet for Real Numbers", a: `<p><b>1.</b> Fundamental Theorem of Arithmetic: every composite number is a unique product of primes.<br><b>2.</b> For two numbers a, b: <b>HCF(a,b) × LCM(a,b) = a × b</b> (valid only for two numbers).<br><b>3.</b> A rational number p/q (in lowest terms) has a <b>terminating</b> decimal only if q = 2ⁿ5ᵐ; otherwise it is non-terminating repeating.<br><b>4.</b> To prove irrationality: proof by contradiction — assume rational, reach a conflict with coprimality.<br><b>5.</b> HCF = product of the smallest powers of common primes; LCM = product of the greatest powers of all primes involved.</p>` }
+    ]}
+  ]
+};
+
+/* FULL SOLUTIONS — Class 10 English: A Letter to God (First Flight Ch 1) + A Triumph of Surgery (Footprints Ch 1) */
+
+
+SOLUTIONS["10::English::A Letter to God"] = {
+  sub: "English • First Flight • Chapter 1 • Complete NCERT Solutions (2026-27)",
+  chips: ["Oral Comprehension", "Thinking about the Text", "Thinking about Language", "Writing & Grammar"],
+  sections: [
+    { h: "🗣️ Oral Comprehension Check (Page 5)", qas: [
+      { q: "Q1. What did Lencho hope for?", a: `<p>Lencho hoped for a good rain, because his crop of corn needed rain for a good harvest. He eagerly watched the sky all morning, hoping for rain clouds.</p>` },
+      { q: "Q2. Why did Lencho say the raindrops were like 'new coins'?", a: `<p>Lencho compared the raindrops to new coins (ten-cent and five-cent pieces) because the rain would bring him a good harvest and thereby money. The big raindrops were like ten-cent pieces and the small ones like five-cent coins.</p>` },
+      { q: "Q3. How did the rain change? What happened to Lencho's fields?", a: `<p>Suddenly a strong wind began to blow and very large hailstones began to fall along with the rain. It rained for an entire hour. The hail fell on the house, the garden, the hillside and the cornfield — and the field was totally destroyed. The corn was completely ruined; the flowers fell and the leaves were stripped from the trees.</p>` },
+      { q: "Q4. What were Lencho's feelings when the hail stopped?", a: `<p>Lencho was filled with sadness. When the hail stopped, he stood in the middle of the field and said to his sons that the hail had left nothing — they would have no corn that year. His soul was filled with sadness, and he felt as if the fields were completely white. He knew they would go hungry unless someone helped them.</p>` }
+    ]},
+    { h: "🗣️ Oral Comprehension Check (Page 6)", qas: [
+      { q: "Q1. Who or what did Lencho have faith in? What did he do?", a: `<p>Lencho had complete faith in God. He believed that God's eyes see everything, even what is deep in one's conscience. So he decided to write a letter to God asking for a hundred pesos to sow his field again and live until the new crop came.</p>` },
+      { q: "Q2. Who read the letter?", a: `<p>The postman read the letter, and when he showed it to his boss, the postmaster also read the letter addressed to God.</p>` },
+      { q: "Q3. What did the postmaster do then?", a: `<p>At first the postmaster laughed, but then he was impressed by Lencho's faith. He did not want Lencho's faith in God to be shaken, so he decided to answer the letter. He and his employees collected seventy pesos and sent the money to Lencho with a letter signed "God".</p>` }
+    ]},
+    { h: "🗣️ Oral Comprehension Check (Page 7)", qas: [
+      { q: "Q1. Was Lencho surprised to find a letter for him with money in it?", a: `<p>No, Lencho was not at all surprised. He had complete faith in God and was sure that God would answer his letter. He was only angry about the shortage of money.</p>` },
+      { q: "Q2. What made him angry?", a: `<p>He became angry when he counted the money and found only seventy pesos instead of the hundred he had asked for. He believed that God could not make a mistake, so he accused the post office employees of taking the rest of the money.</p>` }
+    ]},
+    { h: "🤔 Thinking about the Text (Page 7)", qas: [
+      { q: "Q1. Who does Lencho have complete faith in? Which sentences in the story tell you this?", a: `<p>Lencho has complete faith in God. The sentences that show this are:</p><p><i>"All through the night, Lencho thought only of his one hope: the help of God, whose eyes, as he had been instructed, see everything, even what is deep in one's conscience."</i></p><p><i>"He wrote 'God' on the letter... It was the type of letter written to God."</i> and <i>"God,' he wrote, 'if you don't help me, my family and I will go hungry this year.'"</i></p>` },
+      { q: "Q2. Why does the postmaster send money to Lencho? Why does he sign the letter 'God'?", a: `<p>The postmaster sent money because he did not want to shake Lencho's deep faith in God. He was impressed by such implicit confidence and decided to answer the letter. He signed it "God" because Lencho had written to God — signing his own name would have shattered Lencho's faith.</p>` },
+      { q: "Q3. Did Lencho try to find out who had sent the money to him? Why/Why not?", a: `<p>No, Lencho did not try to find out who had sent the money. He was so certain that God had sent it that he never doubted it for a moment. He believed that God's eyes see everything.</p>` },
+      { q: "Q4. Who does Lencho think has taken the rest of the money? What is the irony in the situation?", a: `<p>Lencho thinks the post office employees have taken the rest of the money. The irony is that the postmaster and his employees were the very people who had generously contributed money to help Lencho — yet he calls them "a bunch of crooks".</p>` },
+      { q: "Q5. Are there people like Lencho in the real world? What kind of a person would you say he is?", a: `<p>Yes, people with such simple, unshakeable faith can still be found. Lencho is <b>hardworking, simple, innocent and extremely faithful</b> — but also <b>naive and a little comical</b>. He clings to rigid ideas: God will send money, and when it falls short, only "crooks" could explain it. His faith is admirable, but his reasoning is amusingly simple.</p>` },
+      { q: "Q6. There are two kinds of conflicts in the story: between humans and nature, and between humans themselves. How are these conflicts illustrated?", a: `<p>The conflict between <b>humans and nature</b> is shown when a sudden hailstorm destroys Lencho's field and all his hopes of harvest — nature hits him with an unforeseen disaster. The conflict between <b>humans themselves</b> appears at the end, when Lencho accuses the innocent post office employees of stealing his money — a conflict born of misplaced suspicion.</p>` }
+    ], },
+    { h: "📚 Thinking about Language", qas: [
+      { q: "Q1. Match the storm names: cyclone, gale, typhoon, tornado, hurricane, whirlwind.", a: `<p><b>1.</b> A violent tropical storm with strong winds moving in a circle: <b>cyclone</b><br><b>2.</b> An extremely strong wind: <b>gale</b><br><b>3.</b> A violent tropical storm with very strong winds: <b>typhoon</b><br><b>4.</b> A violent storm whose centre is a cloud in the shape of a funnel: <b>tornado</b><br><b>5.</b> A violent storm with very strong winds, especially in the western Atlantic Ocean: <b>hurricane</b><br><b>6.</b> A very strong wind that moves very fast in a spinning movement: <b>whirlwind</b></p>` },
+      { q: "Q2. Match the uses of the word 'hope' (verb/noun) in the given sentences.", a: `<p><b>1.</b> "Will you get the subjects you want to study in college? I hope so." → <b>(ii) thinking that this would happen</b><br><b>2.</b> "I hope you don't mind my saying this..." → <b>(iv) a feeling that something good will probably happen</b><br><b>3.</b> "This discovery will give new hope to HIV/AIDS sufferers." → <b>(i) a chance for something good to happen</b><br><b>4.</b> "We were hoping against hope that the judges would not notice our mistakes." → <b>(v) stopped believing that this good thing would happen</b><br><b>5.</b> "He hoped that one day his computer would be repaired." → <b>(iii) thinking that this would happen</b></p>` },
+      { q: "Q3. Find sentences in the story with the given words: eyes (line 5), frozen (line 16), new coins (line 18), sad (line 26), satisfied (line 54).", a: `<p><b>eyes:</b> "…the help of God, whose eyes see everything…"<br><b>frozen:</b> "The field was white, as if covered with salt. Not a leaf remained on the trees." — the corn was totally destroyed / <i>"a plague of locusts... left the field looking frozen"</i><br><b>new coins:</b> "The rain was coming down. 'These are truly new coins,' he said."<br><b>sad:</b> "A sad look came over his face."<br><b>satisfied:</b> "The postmaster was satisfied with his answer."</p>` }
+    ]},
+    { h: "✍️ Writing & Exam Practice", qas: [
+      { q: "Character sketch of Lencho (frequently asked in exams).", a: `<p>Lencho is a hardworking farmer with a strong belief that hard work is needed to earn a living. He is simple, innocent and deeply faithful — his faith in God is so strong that he writes a letter directly to God. He is also stubborn: once he believes something, nothing can shake it. His naivety is comic — having received seventy pesos from the very post office employees he accuses of theft. Yet his dignity, honesty and unwavering faith make him an unforgettable character.</p>` },
+      { q: "What is the theme of the story 'A Letter to God'?", a: `<p>The story explores <b>unshakeable faith</b>, the contrast between the <b>generosity of ordinary people</b> (the postmaster and employees) and <b>human suspicion</b>, and the <b>irony</b> of charity being mistaken for theft. It shows that humans, not God, are the real answer to prayers — yet the recipient may never realise it.</p>` },
+      { q: "Short Answer: Why did Lencho write the letter to God? How did the postmaster help him?", a: `<p>Lencho's crop was destroyed by hail and his family faced hunger. With full faith in God, he wrote a letter asking for a hundred pesos. The postmaster, moved by his faith, collected seventy pesos from his employees and himself, sent it to Lencho signed "God", so that his faith would not be shaken.</p>` }
+    ]}
+  ]
+};
+
+SOLUTIONS["10::English::A Triumph of Surgery"] = {
+  sub: "English • Footprints Without Feet • Chapter 1 • Complete NCERT Solutions (2026-27)",
+  chips: ["Read & Find Out", "Think about It", "Talk about It", "Extra Questions"],
+  sections: [
+    { h: "📖 Read and Find Out (Page 1)", qas: [
+      { q: "What was Mrs Pumphrey worried about?", a: `<p>Mrs Pumphrey was worried about her pet dog, Tricki, who had become listless, lazy and "sausage-like" — he would eat all day and had no energy. He refused food and lay panting on the rug.</p>` }
+    ]},
+    { h: "🤔 Think about the Text", qas: [
+      { q: "Q1. Do you think Tricki was really ill? What was wrong with him?", a: `<p>No, Tricki was not really ill — he was simply overfed. His listlessness was the result of rich food, lack of exercise and too many cream cakes; it was not due to any disease.</p>` },
+      { q: "Q2. Why is Mrs Pumphrey worried about Tricki? Why is the name 'A Triumph of Surgery' appropriate?", a: `<p>Mrs Pumphrey is worried because Tricki has stopped eating and appears listless. The title is ironic: Tricki is "cured" not by any surgery but simply by proper diet, water and exercise. Mrs Pumphrey's over-affection had made him ill; the doctor's firm, simple discipline cured him — no operation was needed at all.</p>` },
+      { q: "Q3. Why was Mrs Pumphrey happy when Tricki got better?", a: `<p>Mrs Pumphrey was overjoyed because Tricki was back to normal — energetic, playful and healthy. She credited Dr Herriot with a miracle and said he had "saved Tricki's life".</p>` },
+      { q: "Q4. What kind of a person is Dr Herriot? What kind of a person is Mrs Pumphrey?", a: `<p><b>Dr Herriot</b> is a skilled, sensible, practical and kind veterinary surgeon. He quickly understands that Tricki's problem is overeating and treats him with simple discipline — no medicine, no operation. He is polite, firm and gently humorous.</p><p><b>Mrs Pumphrey</b> is rich, kind-hearted and extremely affectionate, but foolishly indulgent. She loves Tricki so much that she feeds him cream cakes, chocolates and brandy toffees — her over-childing makes him ill.</p>` },
+      { q: "Q5. How does he cure Tricki? What was his advice to Mrs Pumphrey?", a: `<p>Dr Herriot keeps Tricki with him for a fortnight: no food for two days, only plenty of water, and then a careful diet with regular exercise among other dogs. Tricki slowly becomes active and healthy. He advises Mrs Pumphrey to give up this habit of excessive feeding, sweets and comfort to the dog.</p>` }
+    ], },
+    { h: "💬 Talk about It", qas: [
+      { q: "Q1. 'Pet keeping is a growing craze.' Do you think pets should be kept at all? Give your views.", a: `<p>Pets give companionship and teach responsibility, but keeping a pet needs care, discipline and time. As the story shows, blind pampering harms the animal. Pets should be kept only if the owner can meet the animal's natural needs — exercise, proper food and training — and can give it a healthy, active life.</p>` }
+    ]},
+    { h: "✍️ Extra Exam Questions", qas: [
+      { q: "How does the story 'A Triumph of Surgery' end? What was the 'surgery'?", a: `<p>The "surgery" was no operation at all — it was simply firm discipline: two days of water only, then a planned diet and plenty of exercise with other dogs. Tricki was restored to health by proper diet and exercise. The ending is ironic and humorous: Mrs Pumphrey thanks the doctor for "saving Tricki's life" with "surgery", when nothing surgical was ever done.</p>` },
+      { q: "Value of the story — what does it teach?", a: `<p>Excessive love and indulgence can harm even those we love most. Discipline, moderation and exercise — in food and in life — keep both animals and people healthy.</p>` }
+    ]}
+  ]
+};
+
+</script>
+<script>
+/* ================= NCERT Saathi — app logic ================= */
+(function(){
+"use strict";
+
+/* ---------- data assembly ---------- */
+const DATA = Object.assign({}, DATA_1_5, DATA_6_8, DATA_9, DATA_10, DATA_11, DATA_12);
+const RES = Object.assign({}, RES_1_5, RES_6_8, RES_9, RES_10, RES_11, RES_12);
+
+const SUBJ_ICONS = {
+  "Maths":"📐","Mathematics":"📐","Science":"🔬","Physics":"⚛️","Chemistry":"🧪","Biology":"🧬",
+  "English":"📖","Hindi":"🪔","Hindi A":"🪔","Hindi B":"🪔","Social Science":"🌏","Sanskrit":"🕉️",
+  "EVS":"🌿","Accountancy":"📊","Business Studies":"💼","Economics":"📈","History":"🏛️",
+  "Geography":"🗺️","Political Science":"⚖️"
+};
+const SUBJ_COLORS = {
+  "Maths":["#eef0ff","#4338ca"],"Science":["#e0f7f4","#0f766e"],"Physics":["#e0f2fe","#0369a1"],
+  "Chemistry":["#fef3db","#b45309"],"Biology":["#e8f7ee","#15803d"],"English":["#ffe9ef","#be123c"],
+  "Hindi":["#fff1e2","#c2410c"],"Hindi A":["#fff1e2","#c2410c"],"Hindi B":["#fff1e2","#c2410c"],
+  "Social Science":["#e8efff","#1d4ed8"],"Sanskrit":["#f3e8ff","#7e22ce"],"EVS":["#e8f7ee","#15803d"],
+  "Accountancy":["#eef0ff","#4338ca"],"Business Studies":["#e0f2fe","#0369a1"],"Economics":["#e8f7ee","#15803d"],
+  "History":["#fef3db","#b45309"],"Geography":["#e0f7f4","#0f766e"],"Political Science":["#f3e8ff","#7e22ce"]
+};
+const STAGES = [
+  {name:"Foundational Stage", sub:"Playful, activity-based books (NCF-FS 2022)", classes:[1,2], cls:"stage-1"},
+  {name:"Preparatory Stage", sub:"Maths Mela, Santoor, Veena, Our Wondrous World", classes:[3,4,5], cls:"stage-2"},
+  {name:"Middle Stage", sub:"Ganita Prakash, Curiosity, Exploring Society, Poorvi, Malhar", classes:[6,7,8], cls:"stage-3"},
+  {name:"Senior Classes", sub:"Class 9 all-new books • Class 10–12 current rationalised NCERT", classes:[9,10,11,12], cls:"stage-4"}
+];
+
+/* ---------- state ---------- */
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem("ns_"+k); return v === null ? d : JSON.parse(v); }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem("ns_"+k, JSON.stringify(v)); }catch(e){} }
+};
+let progress = store.get("progress", {});          // "key" -> true
+let theme = store.get("theme", "light");
+if(theme === "dark") document.documentElement.setAttribute("data-theme","dark");
+
+/* ---------- helpers ---------- */
+const $ = (s, el) => (el||document).querySelector(s);
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const app = $("#app");
+
+function chapterKey(cls, subj, unit, title){ return cls + "::" + subj + "::" + title; }
+function allChapters(){
+  const out = [];
+  for(const cls of Object.keys(DATA)){
+    for(const s of DATA[cls]){
+      for(const u of s.u){
+        for(const t of u[2]){
+          out.push({ cls:Number(cls), subj:s.n, book:s.b, unit:u[1], title:t, key:chapterKey(cls, s.n, u[1], t) });
+        }
+      }
+    }
+  }
+  return out;
+}
+const ALL = allChapters();
+const hasFull = (cls, subj, title) => !!SOLUTIONS[chapterKey(cls, subj, "", title)];
+function classCount(cls){
+  const d = DATA[cls] || []; let n = 0;
+  d.forEach(s => s.u.forEach(u => { n += u[2].length; }));
+  return {subjects:d.length, chapters:n};
+}
+const totalChapters = ALL.length;
+const totalSubjects = Object.values(DATA).reduce((a,d)=>a+d.length,0);
+
+function toast(msg){
+  const t = $("#toast"); t.textContent = msg; t.classList.add("on");
+  clearTimeout(t._t); t._t = setTimeout(()=>t.classList.remove("on"), 2200);
+}
+function gotoTab(id){
+  const st = document.getElementById(id);
+  if(!st) return false;
+  const qa = st.closest("details");
+  if(qa) qa.open = true;
+  return true;
+}
+
+/* ---------- views ---------- */
+function viewHome(){
+  const clsCards = [];
+  STAGES.forEach(st => {
+    st.classes.forEach(c => {
+      const {chapters} = classCount(c);
+      clsCards.push(`<a class="ccard ${st.cls}" href="#/class/${c}" style="animation-delay:${c*30}ms">
+        <span class="bar"></span>
+        <span class="lbl">${st.name}</span>
+        <div class="num">${c}</div>
+        <div class="sub">${c===9 ? "All-new 2026–27 books" : (c===10 ? "Board year • current NCERT" : (c>=11 ? (c===12?"Board year • current books":"Current rationalised books") : (c<=5 ? "New NCF books" : "New NCF books")))}</div>
+        <span class="cnt">${chapters} chapters</span>
+      </a>`);
+    });
+  });
+
+  const quick = [
+    ["full","FULL","10 Science • Chemical Reactions and Equations","Complete Q&A inside • 2026-27 edition","#/chapter/10/Science/1"],
+    ["full","FULL","10 Maths • Real Numbers (Ex 1.1 + 1.2)","Step-by-step • rationalised pattern","#/chapter/10/Maths/1"],
+    ["full","FULL","10 English • A Letter to God","First Flight Ch 1 • all answers","#/chapter/10/English/1"],
+    ["full","FULL","10 English • A Triumph of Surgery","Footprints Ch 1 • full Q&A","#/chapter/10/English/20"],
+    ["new","NEW","Class 9 — Ganita Manjari, Exploration, Kaveri","All-new 2026-27 books","#/class/9"],
+    ["new","NEW","Class 6 — Ganita Prakash, Curiosity","NCF books • full chapter lists","#/class/6"],
+    ["top","TOP","Class 10 — Maths, Science, SST, English","Current rationalised syllabus","#/class/10"],
+    ["top","TOP","Class 12 — board year solutions","Physics, Chemistry, Maths, Bio…","#/class/12"]
+  ];
+  const tagColor = {full:"background:var(--ok-soft);color:var(--ok)", new:"background:var(--brand-soft);color:var(--brand-ink)", top:"background:var(--amber-soft);color:var(--amber)"};
+
+  app.innerHTML = `
+  <section class="hero">
+    <div class="in">
+      <h1>Every NCERT chapter, <span>minus the noise.</span></h1>
+      <p>Class 1–12 books, chapter lists and NCERT solutions for session <b>2026–27</b> — completely ad-free, built just for you. Full step-by-step solutions are written right here; every other chapter links straight to trusted solution pages and official NCERT books.</p>
+      <div class="hsearch">
+        <input id="heroSearch" type="search" placeholder="Try “Light”, “Fractions” or “Nelson Mandela”…" aria-label="Search chapters">
+        <button id="heroGo">Search</button>
+      </div>
+      <div class="hnote"><span>✓ No ads, ever</span><span>✓ New NCF books 1–9</span><span>✓ 2026–27 syllabus</span><span>✓ Hindi &amp; Sanskrit books included</span></div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="stat"><b>12</b><span>Classes covered</span></div>
+    <div class="stat"><b>${totalSubjects}</b><span>Subject–book sets</span></div>
+    <div class="stat"><b>${totalChapters}</b><span>Chapters listed</span></div>
+    <div class="stat"><b>0</b><span>Ads. Promise.</span></div>
+  </div>
+
+  <section class="sec">
+    <div class="sec-head"><div><h2>Choose your class</h2><p>2026–27 books — classes 1–9 use the new NCF textbooks, 10–12 the current NCERT books.</p></div></div>
+    <div class="class-grid">${clsCards.join("")}</div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><div><h2>Why this site</h2><p>LearnCBSE-style content, but cleaner, faster and easier on the eyes.</p></div></div>
+    <div class="feats">
+      <div class="feat"><div class="ic" style="background:var(--ok-soft)">🚫</div><div><b>Zero ads</b><span>No banners, pop-ups or redirects. Just your books and solutions.</span></div></div>
+      <div class="feat"><div class="ic" style="background:var(--brand-soft)">✍️</div><div><b>Full solutions inside</b><span>Hand-written, exam-ready answers for key chapters — expandable Q&amp;A cards.</span></div></div>
+      <div class="feat"><div class="ic" style="background:var(--amber-soft)">🆕</div><div><b>2026–27 correct</b><span>New books for 1–9 (Ganita Manjari, Exploration, Kaveri…), rationalised 10–12.</span></div></div>
+      <div class="feat"><div class="ic" style="background:var(--teal-soft)">🌙</div><div><b>Easy on the eyes</b><span>Dark mode, smooth animations, mobile-friendly and printable.</span></div></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head"><div><h2>Popular right now</h2><p>Start here — ready-made full solutions and the classes students open most.</p></div></div>
+    <div class="qgrid">
+      ${quick.map(q => `<a class="ql" href="${q[3]}"><span class="tag" style="${tagColor[q[0]]}">${q[1]}</span><span><b>${q[2]}</b><small>${esc(q[4])}</small></span></a>`).join("")}
+    </div>
+  </section>`;
+
+  const hs = $("#heroSearch"), hb = $("#heroGo");
+  const go = () => { const q = hs.value.trim(); if(q) location.hash = "#/search/" + encodeURIComponent(q); };
+  hb.addEventListener("click", go);
+  hs.addEventListener("keydown", e => { if(e.key === "Enter") go(); });
+}
+
+function viewClasses(){
+  const blocks = STAGES.map(st => `
+    <section class="sec" style="margin-top:26px">
+      <div class="sec-head"><div><h2>${st.name}</h2><p>${st.sub}</p></div></div>
+      <div class="class-grid">
+        ${st.classes.map(c => {
+          const {subjects, chapters} = classCount(c);
+          return `<a class="ccard ${st.cls}" href="#/class/${c}"><span class="bar"></span><div class="num">${c}</div><div class="sub">${subjects} subjects · ${chapters} chapters</div><span class="cnt">Open →</span></a>`;
+        }).join("")}
+      </div>
+    </section>`).join("");
+  app.innerHTML = `
+    <div class="phead"><h1>All Classes — 1 to 12</h1><p>Session 2026–27 chapter lists for every NCERT subject. Pick a class to see subjects, books and chapters.</p></div>
+    ${blocks}`;
+}
+
+function viewClass(cls){
+  const data = DATA[cls];
+  if(!data) return viewNotFound();
+  const st = STAGES.find(s => s.classes.includes(cls));
+  const {chapters} = classCount(cls);
+  const body = data.map(s => {
+    const res = RES[cls + "-" + s.n] || {};
+    const total = s.u.reduce((a,u)=>a+u[2].length,0);
+    let flatIdx = 0; // subject-wide running index (matches viewChapter / search)
+    const unitsHtml = s.u.map(u => {
+      const label = (u[1] === "Chapters" || u[1] === "पाठ" || u[1] === "Themes" || u[1].startsWith("Units")) ? "" :
+        `<div class="unit-label">${u[0] ? `<i>${esc(u[0])}</i>` : ""} ${esc(u[1])}</div>`;
+      const items = u[2].map((t) => {
+        flatIdx++;
+        const idxNow = flatIdx;
+        const key = chapterKey(cls, s.n, u[1], t);
+        const full = !!SOLUTIONS[key];
+        const done = !!progress[key];
+        return `<a class="chap" href="#/chapter/${cls}/${encodeURIComponent(s.n)}/${idxNow}">
+          <span class="no">${idxNow}</span><span class="tx">${esc(t)}</span>
+          ${full ? `<span class="bdg full">FULL SOLUTIONS</span>` : (done ? `<span class="bdg done">READ ✓</span>` : "")}
+          <span class="arr">→</span></a>`;
+      }).join("");
+      return label + items;
+    }).join("");
+
+    return `<section class="subj">
+      <div class="subj-head">
+        <span class="subj-ico" style="background:${(SUBJ_COLORS[s.n]||["#eef0ff","#4338ca"])[0]};color:${(SUBJ_COLORS[s.n]||["#eef0ff","#4338ca"])[1]}">${SUBJ_ICONS[s.n]||"📘"}</span>
+        <div><h3>${esc(s.n)}</h3><span class="bk">📕 ${esc(s.b)} · ${total} chapters</span></div>
+        <div class="sp">
+          ${res.ys ? `<a class="btn" href="${res.ys}" target="_blank" rel="noopener">NCERT Solutions ↗</a>` : ""}
+          <a class="btn primary" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">📕 NCERT Book ↗</a>
+        </div>
+      </div>
+      <div class="subj-body">
+        ${res.note ? `<div class="note-line">ℹ️ ${esc(res.note)}</div>` : ""}
+        ${unitsHtml}
+      </div>
+    </section>`;
+  }).join("");
+
+  app.innerHTML = `
+    <div class="crumbs"><a href="#/">Home</a><span class="sep">/</span><a href="#/classes">Classes</a><span class="sep">/</span><span>Class ${cls}</span></div>
+    <div class="phead">
+      <h1>Class ${cls} — NCERT Solutions &amp; Books <span style="color:var(--muted);font-weight:600;font-size:.55em">2026–27</span></h1>
+      <p>${st ? st.name + " • " : ""}${data.length} subjects, ${chapters} chapters. Tap any chapter for solutions, notes and the textbook.</p>
+      <div class="chips">
+        <span class="chip brand">📚 ${data.length} subjects</span>
+        <span class="chip">📄 ${chapters} chapters</span>
+        <span class="chip ok">✓ 2026–27 edition</span>
+        ${cls <= 9 ? `<span class="chip">🆕 New NCF books</span>` : `<span class="chip">📘 Current NCERT books</span>`}
+      </div>
+    </div>
+    ${body}`;
+}
+
+function findChapter(cls, subj, idx){
+  const data = DATA[cls]; if(!data) return null;
+  const s = data.find(x => x.n === subj); if(!s) return null;
+  const flat = [];
+  s.u.forEach(u => u[2].forEach(t => flat.push({t, unit:u[1]})));
+  const c = flat[idx - 1]; if(!c) return null;
+  return { subj:s, item:c, flat, index:idx };
+}
+
+function viewChapter(cls, subj, idx){
+  const f = findChapter(cls, subj, idx);
+  if(!f) return viewNotFound();
+  const key = chapterKey(cls, subj, f.item.unit, f.item.t);
+  const sol = SOLUTIONS[key] || null;
+  const res = RES[cls + "-" + subj] || {};
+  const flat = f.flat;
+  const prev = idx > 1 ? {i: idx-1, t: flat[idx-2].t} : null;
+  const next = idx < flat.length ? {i: idx+1, t: flat[idx].t} : null;
+  const done = !!progress[key];
+
+  let mainHtml = "";
+  if(sol){
+    mainHtml = `
+      <div class="sol-top">
+        <button class="btn" id="expandAll">＋ Expand all answers</button>
+        <button class="btn" id="collapseAll">－ Collapse all</button>
+        <button class="btn" onclick="window.print()">🖨️ Print</button>
+      </div>
+      ${sol.sections.map((sec, si) => `
+        <section class="sol-sec">
+          <h2>${esc(sec.h)}</h2>
+          ${sec.qas.map((qa, qi) => {
+            const m = qa.q.match(/^Q\s*(\d+)\s*[.):]\s*/);
+            const label = m ? m[1] : (qi + 1);
+            const qtext = m ? qa.q.slice(m[0].length) : qa.q;
+            return `
+            <details class="qa" ${si===0 && qi===0 ? "open" : ""}>
+              <summary><span class="qmark">Q${label}</span><span class="qtxt">${esc(qtext)}</span><span class="chev">▾</span></summary>
+              <div class="ans">${qa.a}</div>
+            </details>`;
+          }).join("")}
+        </section>`).join("")}`;
+  } else {
+    mainHtml = `
+      <div class="res-card">
+        <h3>📘 NCERT Solutions for “${esc(f.item.t)}”</h3>
+        <p>This chapter's complete solution set lives on our trusted partner pages and the official NCERT textbook. Everything opens in a new tab — no ads on this site, ever.</p>
+        <div class="res-links">
+          ${res.ys ? `<a class="btn primary" href="${res.ys}" target="_blank" rel="noopener">Open NCERT Solutions ↗</a>` : ""}
+          ${res.perChapter ? `<a class="btn" href="${res.perChapter(idx)}" target="_blank" rel="noopener">Chapter ${idx} solutions ↗</a>` : ""}
+          ${res.lc ? `<a class="btn" href="${res.lc}" target="_blank" rel="noopener">LearnCBSE page ↗</a>` : ""}
+          <a class="btn" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">📕 NCERT Textbook ↗</a>
+        </div>
+      </div>
+      <div class="res-card">
+        <h3>✍️ About this chapter</h3>
+        <p><b>Book:</b> ${esc(f.subj.b)} · <b>Unit:</b> ${esc(f.item.unit)} · <b>Class ${cls} ${esc(subj)}</b>${res.note ? " · " + esc(res.note) : ""}</p>
+        <p style="margin-bottom:0">💡 Tip: Try solving the textbook questions yourself first, then check the answers — and mark the chapter done below to track your revision.</p>
+      </div>
+      <div class="res-card">
+        <h3>🆕 Want a chapter fully solved right here?</h3>
+        <p style="margin-bottom:0">Chapters marked <b style="color:var(--ok)">FULL SOLUTIONS</b> have complete answers written inside this site (Class 10 Science Ch 1, Maths Ch 1, English Ch 1 &amp; 9 so far). More are being added — check back!</p>
+      </div>`;
+  }
+
+  app.innerHTML = `
+    <div class="crumbs">
+      <a href="#/">Home</a><span class="sep">/</span><a href="#/class/${cls}">Class ${cls}</a><span class="sep">/</span>
+      <a href="#/class/${cls}">${esc(subj)}</a><span class="sep">/</span><span>${esc(f.item.t)}</span>
+    </div>
+    <div class="phead">
+      <div style="display:flex;gap:6px;align-items:center;margin-bottom:6px;flex-wrap:wrap">
+        <span class="chip brand">${SUBJ_ICONS[subj]||"📘"} ${esc(subj)}</span>
+        <span class="chip">Class ${cls}</span>
+        ${f.subj.b !== subj ? `<span class="chip">📕 ${esc(f.subj.b)}</span>` : ""}
+        ${sol ? `<span class="chip ok">✓ FULL SOLUTIONS INSIDE</span>` : ""}
+      </div>
+      <h1>${esc(f.item.t)}</h1>
+      <p>${sol ? esc(sol.sub) : "Chapter " + idx + " • " + esc(f.item.unit) + " • Class " + cls + " " + esc(subj) + " (" + esc(f.subj.b) + ")"}</p>
+    </div>
+    ${mainHtml}
+    <div class="res-card" style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+      <div style="flex:1;min-width:220px"><h3 style="margin:0">📈 Track your revision</h3><p style="margin:3px 0 0" id="progText">${done ? "✓ Marked as done." : "Mark this chapter as done when you finish revising it."}</p></div>
+      <button class="btn ${done?"ok":"primary"}" id="doneBtn">${done ? "✓ Done — undo?" : "Mark chapter as done"}</button>
+    </div>
+    <div class="pn">
+      ${prev ? `<a href="#/chapter/${cls}/${encodeURIComponent(subj)}/${prev.i}"><small>← Previous</small><b>${esc(prev.t)}</b></a>` : "<span></span>"}
+      ${next ? `<a class="next" href="#/chapter/${cls}/${encodeURIComponent(subj)}/${next.i}"><small>Next →</small><b>${esc(next.t)}</b></a>` : ""}
+    </div>`;
+
+  const exp = $("#expandAll"), col = $("#collapseAll");
+  if(exp) exp.addEventListener("click", () => app.querySelectorAll("details.qa").forEach(d => d.open = true));
+  if(col) col.addEventListener("click", () => app.querySelectorAll("details.qa").forEach(d => d.open = false));
+  const db = $("#doneBtn");
+  db.addEventListener("click", () => {
+    if(progress[key]){ delete progress[key]; toast("Unmarked"); } else { progress[key] = true; toast("✓ Marked as done. Nice!"); }
+    store.set("progress", progress);
+    viewChapter(cls, subj, idx);
+  });
+  window.scrollTo({top:0, behavior:"instant" in window ? "auto" : "auto"});
+}
+
+function viewSolutions(){
+  const keys = Object.keys(SOLUTIONS);
+  const cards = keys.map(k => {
+    const [cls, subj, title] = k.split("::");
+    return `<a class="ql" href="#/chapter/${cls}/${encodeURIComponent(subj)}/${findIndexFor(cls, subj, title)}">
+      <span class="tag" style="background:var(--ok-soft);color:var(--ok)">FULL</span>
+      <span><b>${esc(title)}</b><small>Class ${cls} ${esc(subj)} • ${SOLUTIONS[k].sections.reduce((a,s)=>a+s.qas.length,0)} solved questions</small></span>
+    </a>`;
+  }).join("");
+  app.innerHTML = `
+    <div class="phead">
+      <h1>Full Solutions — written right here</h1>
+      <p>Complete, exam-ready NCERT solutions hosted inside this site (no redirects, no ads). Each set covers every intext question and exercise question of the 2026–27 edition.</p>
+      <div class="chips"><span class="chip ok">✓ ${keys.length} chapter sets live</span><span class="chip">More added regularly</span></div>
+    </div>
+    <div class="qgrid">${cards}</div>
+    <div class="res-card" style="margin-top:18px">
+      <h3>Want another chapter solved in full?</h3>
+      <p style="margin-bottom:0">Open any class → chapter that shows <b style="color:var(--ok)">FULL SOLUTIONS</b>. For chapters without the badge, the chapter page links to trusted solution sets (Tiwari Academy / LearnCBSE) plus the official NCERT textbook.</p>
+    </div>`;
+}
+function findIndexFor(cls, subj, title){
+  const f = ALL.find(c => c.cls === Number(cls) && c.subj === subj && c.title === title);
+  if(!f) return 1;
+  const d = DATA[cls].find(s => s.n === subj);
+  let i = 0;
+  for(const u of d.u){ for(const t of u[2]){ i++; if(t === title) return i; } }
+  return 1;
+}
+
+function viewSearch(q){
+  const ql = q.trim().toLowerCase();
+  const res = ql ? ALL.filter(c => c.title.toLowerCase().includes(ql) || c.subj.toLowerCase().includes(ql) || c.book.toLowerCase().includes(ql) || c.unit.toLowerCase().includes(ql)) : [];
+  const shown = res.slice(0, 120);
+  app.innerHTML = `
+    <div class="phead">
+      <h1>Search results for “${esc(q)}”</h1>
+      <p>${res.length ? res.length + " chapter" + (res.length>1?"s":"") + " found" + (res.length>120?" (showing first 120)":"") : "No chapters matched. Try a shorter word — e.g. “Light”, “Fractions”, “Tiger”."}</p>
+    </div>
+    <div class="srch-res">
+      ${shown.map(c => {
+        const idx = findIndexFor(c.cls, c.subj, c.title);
+        const full = !!SOLUTIONS[c.key];
+        const unit = (c.unit === "Chapters" || c.unit === "पाठ" || c.unit === "Themes") ? "" : c.unit;
+        const sub = [c.subj, c.book !== c.subj ? c.book : null, unit || null].filter(Boolean).join(" • ");
+        return `<a class="sr" href="#/chapter/${c.cls}/${encodeURIComponent(c.subj)}/${idx}">
+          <span class="cls">Class ${c.cls}</span>
+          <span style="flex:1"><b>${esc(c.title)}</b><small>${esc(sub)}</small></span>
+          ${full ? `<span class="bdg full">FULL</span>` : ""}
+        </a>`;
+      }).join("")}
+    </div>`;
+}
+
+function viewNotFound(){
+  app.innerHTML = `<div class="phead"><h1>Page not found 🔍</h1><p>That page doesn't exist. <a href="#/">Go back home</a> or <a href="#/classes">browse classes</a>.</p></div>`;
+}
+
+/* ---------- router ---------- */
+function route(){
+  const hash = location.hash || "#/";
+  const parts = hash.replace(/^#\/?/, "").split("/").map(p => decodeURIComponent(p));
+  const page = parts[0] || "";
+  app.classList.remove("view"); void app.offsetWidth; app.classList.add("view"); // retrigger animation
+
+  if(!page) return viewHome();
+  if(page === "classes") return viewClasses();
+  if(page === "solutions") return viewSolutions();
+  if(page === "class") return viewClass(Number(parts[1]));
+  if(page === "chapter") return viewChapter(Number(parts[1]), parts[2], Number(parts[3]));
+  if(page === "search") return viewSearch(parts.slice(1).join("/") || "");
+  return viewNotFound();
+}
+window.addEventListener("hashchange", route);
+window.addEventListener("load", route);
+route();
+
+/* ---------- header search ---------- */
+const hs = $("#hsearch");
+if(hs) hs.addEventListener("keydown", e => {
+  if(e.key === "Enter"){ const q = hs.value.trim(); if(q){ location.hash = "#/search/" + encodeURIComponent(q); hs.value = ""; } }
+});
+
+/* ---------- theme ---------- */
+const tBtn = $("#themeBtn");
+tBtn.addEventListener("click", () => {
+  theme = theme === "dark" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", theme);
+  store.set("theme", theme);
+  toast(theme === "dark" ? "🌙 Dark mode on" : "☀️ Light mode on");
+});
+})();
+
+</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6ae609bc9c4e8e0',t:'MTc5NzQzMTMzNg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6ae609bc9c4e8e0',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
